@@ -12,6 +12,19 @@
 
 ---
 
+## Screenshots
+
+### Isolated Profiles, Proxies & Live Quota Tracking
+![Cosmox Multi Account Manager — Isolated Profiles Workspace](screenshots/screenshot-workspace.png)
+
+### Multi-Agent Group Chat (`Review Flow` · Web + OpenAI API + Local CLI)
+![Cosmox Multi Account Manager — Group Chat Orchestrator](screenshots/screenshot-group-chat.png)
+
+### Obsidian Dark Mode
+![Cosmox Multi Account Manager — Dark Mode Workspace](screenshots/screenshot-dark-mode.png)
+
+---
+
 ## Why Cosmox?
 
 Operating multiple AI accounts inside standard browser profiles causes cookie bleed, session logouts, mixed WebRTC/DNS fingerprints, and tedious tab switching. **Cosmox Multi Account Manager** isolates every account at the WebView2 container, network, and timezone layers—then unifies them inside one multi-agent command center.
