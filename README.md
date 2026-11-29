@@ -15,13 +15,13 @@
 ## Screenshots
 
 ### Isolated Profiles, Proxies & Live Quota Tracking
-![Cosmox Multi Account Manager — Isolated Profiles Workspace](screenshots/screenshot-workspace.png)
+![Cosmox Multi Account Manager — Isolated Profiles Workspace](https://cosmoxmultiaccountmanager.cosmoxorigin.com/assets/screenshot-workspace.png)
 
 ### Multi-Agent Group Chat (`Review Flow` · Web + OpenAI API + Local CLI)
-![Cosmox Multi Account Manager — Group Chat Orchestrator](screenshots/screenshot-group-chat.png)
+![Cosmox Multi Account Manager — Group Chat Orchestrator](https://cosmoxmultiaccountmanager.cosmoxorigin.com/assets/screenshot-group-chat.png)
 
 ### Obsidian Dark Mode
-![Cosmox Multi Account Manager — Dark Mode Workspace](screenshots/screenshot-dark-mode.png)
+![Cosmox Multi Account Manager — Dark Mode Workspace](https://cosmoxmultiaccountmanager.cosmoxorigin.com/assets/screenshot-dark-mode.png)
 
 ---
 
