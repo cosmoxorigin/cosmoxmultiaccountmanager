@@ -7,7 +7,7 @@
 [![License](https://img.shields.io/badge/License-Apache--2.0-1e1512?style=flat-square)](https://cosmoxmultiaccountmanager.cosmoxorigin.com/)
 
 - **Official Website:** https://cosmoxmultiaccountmanager.cosmoxorigin.com/
-- **Download Windows Trial (v1.0.6):** [Cosmox-Trial-1.0.6-x64-Setup.exe (291.1 MiB, WebView2 Bundled)](https://cosmoxmultiaccountmanager.cosmoxorigin.com/downloads/Cosmox-Trial-1.0.6-x64-Setup.exe)
+- **Download Windows Trial (v1.0.6):** [Cosmox-Trial-1.0.10-x64-Setup.exe (291.1 MiB, WebView2 Bundled)](https://cosmoxmultiaccountmanager.cosmoxorigin.com/downloads/Cosmox-Trial-1.0.10-x64-Setup.exe)
 - **Full License / Support:** [Message on WhatsApp](https://wa.me/919027748599)
 
 ---
@@ -65,8 +65,8 @@ Collaborate across **Muse**, **Hark**, **OpenAI-compatible REST endpoints** (Dee
 | Package | `Cosmox-Trial-1.0.6-x64-Setup.exe` |
 | Version | `1.0.6` (7-day full workspace evaluation; local data preserved) |
 | Size | `305,248,131` bytes (`291.1 MiB`, WebView2 Runtime included) |
-| Direct Download | https://cosmoxmultiaccountmanager.cosmoxorigin.com/downloads/Cosmox-Trial-1.0.6-x64-Setup.exe |
-| SHA-256 | `DBA1D41089A7E944665002B7C055F3AFE8DA6B520D2B24E061575C0A82D835A4` |
+| Direct Download | https://cosmoxmultiaccountmanager.cosmoxorigin.com/downloads/Cosmox-Trial-1.0.10-x64-Setup.exe |
+| SHA-256 | `a32e22909abc99ff2350606ae457beccc61c7029f38aec71d34567db031d55f9` |
 
 Verify downloaded installer hash on Windows before running:
 
