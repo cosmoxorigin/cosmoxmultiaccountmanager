@@ -7,7 +7,7 @@
 [![License](https://img.shields.io/badge/License-Apache--2.0-1e1512?style=flat-square)](https://cosmoxmultiaccountmanager.cosmoxorigin.com/)
 
 - **Official Website:** https://cosmoxmultiaccountmanager.cosmoxorigin.com/
-- **Download Windows Trial (v1.0.6):** [Cosmox-Trial-1.0.10-x64-Setup.exe (291.1 MiB, WebView2 Bundled)](https://cosmoxmultiaccountmanager.cosmoxorigin.com/downloads/Cosmox-Trial-1.0.10-x64-Setup.exe)
+- **Download Windows Trial (v1.0.10):** [Cosmox-Trial-1.0.10-x64-Setup.exe (291.1 MiB, WebView2 Bundled)](https://cosmoxmultiaccountmanager.cosmoxorigin.com/downloads/Cosmox-Trial-1.0.10-x64-Setup.exe)
 - **Full License / Support:** [Message on WhatsApp](https://wa.me/919027748599)
 
 ---
