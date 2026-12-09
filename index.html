@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Run multiple Muse and Hark accounts in one isolated Windows workspace with per-account proxies, anti-leak protection, Group Chat and encrypted sync.">
+  <meta name="theme-color" content="#ffcfaf">
+  <meta name="color-scheme" content="light">
+  <meta property="og:title" content="Cosmox Multi Account Manager — Isolated AI Accounts & Multi-Agent Workspace">
+  <meta property="og:description" content="Manage Muse, Hark, OpenAI-compatible APIs, and local CLIs in one isolated workspace with parallel Group Chat, Review pipelines, and per-account anti-leak protection.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://cosmoxmultiaccountmanager.cosmoxorigin.com/assets/app-logo.png">
+  <meta property="og:url" content="https://cosmoxmultiaccountmanager.cosmoxorigin.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cosmox Multi Account Manager for Muse, Hark &amp; AI Accounts">
+  <meta name="twitter:description" content="Run multiple Muse and Hark accounts in one isolated Windows workspace with per-account proxies, anti-leak protection, Group Chat and encrypted sync.">
+  <meta name="twitter:image" content="https://cosmoxmultiaccountmanager.cosmoxorigin.com/assets/app-logo.png">
+  <link rel="canonical" href="https://cosmoxmultiaccountmanager.cosmoxorigin.com/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Cosmox Multi Account Manager",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Windows 10, Windows 11",
+        "description": "Run multiple Muse and Hark accounts in one isolated Windows workspace with per-account proxies, anti-leak protection, Group Chat and encrypted sync.",
+        "url": "https://cosmoxmultiaccountmanager.cosmoxorigin.com/",
+        "downloadUrl": "https://cosmoxmultiaccountmanager.cosmoxorigin.com/downloads/Cosmox-4.0.1-x64-Setup.exe",
+        "offers": {
+          "@type": "Offer",
+          "availability": "https://schema.org/InStock",
+          "url": "https://cosmoxmultiaccountmanager.cosmoxorigin.com/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What happens when the 7-day trial ends?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Access to the workspace locks cleanly without wiping your profiles, proxies, cookies, or Group Chat logs. Upgrading to the Full build restores your entire local vault immediately."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I verify my download integrity on Windows?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Run certutil -hashfile Cosmox-4.0.1-x64-Setup.exe SHA256 in Command Prompt or PowerShell's Get-FileHash and confirm it matches the checksum on the download page."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <title>Cosmox Multi Account Manager for Muse, Hark &amp; AI Accounts</title>
+  <link rel="icon" href="assets/app-logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script src="hero-orbit.js?v=2" defer></script>
+</head>
+<body>
+  <div class="ambient-mesh" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Cosmox home">
+        <span class="brand-mark"><img src="assets/app-logo.png" width="32" height="32" alt="Cosmox Multi Account Manager logo"></span>
+        <span class="brand-text">
+          <strong>Cosmox</strong>
+          <small>Multi Account Manager</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#features">Capabilities</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#workflows">Workflows</a>
+        <a href="#security">Isolation</a>
+        <a href="#download">Download</a>
+        <a class="nav-cta" href="downloads/Cosmox-4.0.1-x64-Setup.exe" download>
+          <span>Download</span>
+          <span aria-hidden="true">↓</span>
+        </a>
+      </nav>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy reveal is-visible">
+        <div class="eyebrow-pill">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span>WINDOWS x64 DESKTOP</span>
+        </div>
+
+        <h1 id="hero-title">Every Muse &amp; Hark account.<br><span>One isolated command center.</span></h1>
+
+        <p class="intro">
+          Run isolated <strong>Muse</strong> and <strong>Hark</strong> web sessions with independent proxies and timezones, dispatch parallel prompts across web + API + CLI agents, and sync encrypted vaults seamlessly.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button primary" href="downloads/Cosmox-4.0.1-x64-Setup.exe" download>
+            <span>Download 7-day Windows trial</span>
+            <span class="btn-badge" aria-hidden="true">x64</span>
+          </a>
+          <a class="button secondary" href="#workflows">
+            <span>Explore Workflows</span>
+          </a>
+        </div>
+
+        <ul class="trust-row" aria-label="Product guarantees">
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+            <span>No Cosmox account required</span>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span>WebRTC &amp; remote DNS leak guard</span>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <span>AES-GCM local &amp; WebDAV sync</span>
+          </li>
+        </ul>
+      </div>
+
+      <figure class="preview reveal is-visible" aria-label="Interactive Cosmox workspace preview">
+        <div class="orbit" aria-hidden="true"></div>
+
+        <div class="window-shell">
+          <div class="window-bar">
+            <div class="window-brand">
+              <img src="assets/app-logo.png" width="18" height="18" alt="Cosmox Multi Account Manager logo">
+              <span>Cosmox Multi Account Manager</span>
+            </div>
+            <div class="preview-tabs" role="tablist" aria-label="Preview workspace mode">
+              <button class="preview-tab active" role="tab" aria-selected="true" data-preview-tab="group" type="button">Group Chat</button>
+              <button class="preview-tab" role="tab" aria-selected="false" data-preview-tab="accounts" type="button">Profiles</button>
+              <button class="preview-tab" role="tab" aria-selected="false" data-preview-tab="review" type="button">Review Flow</button>
+            </div>
+          </div>
+
+          <div class="workspace">
+            <div class="rail" aria-hidden="true">
+              <span class="rail-icon current" title="Group Workspaces">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </span>
+              <span class="rail-icon"><img src="assets/muse.png" width="20" height="20" alt=""></span>
+              <span class="rail-icon"><img src="assets/hark.svg" width="18" height="18" alt=""></span>
+              <span class="rail-divider"></span>
+              <span class="rail-icon muted" title="Encrypted Sync">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+              </span>
+            </div>
+
+            <!-- PANEL 1: GROUP CHAT -->
+            <div class="stage-panel active" data-preview-panel="group">
+              <div class="group-head">
+                <div class="group-head-left">
+                  <strong>Architecture Sprint</strong>
+                  <span class="pill-count">3 active</span>
+                </div>
+                <div class="mode-pills" aria-label="Preview workflow indicator">
+                  <button class="mode-chip active" data-demo-mode="parallel" type="button">Parallel</button>
+                  <button class="mode-chip" data-demo-mode="review" type="button">Review</button>
+                  <button class="mode-chip" data-demo-mode="relay" type="button">A2A</button>
+                </div>
+              </div>
+
+              <div class="messages" id="hero-demo-messages">
+                <p class="sent">Design a zero-downtime auth token rotation strategy for our edge API.</p>
+
+                <div class="reply">
+                  <img src="assets/muse.png" width="24" height="24" alt="">
+                  <div class="reply-body">
+                    <div class="reply-meta"><strong>Muse · SG-01</strong><span>Asia/Singapore</span><span class="stage-tag">Done</span></div>
+                    <p>Use dual active signing keys via JWKS with a 15-minute overlap window before retiring the previous <code>kid</code>.</p>
+                  </div>
+                </div>
+
+                <div class="reply">
+                  <img src="assets/hark.svg" width="24" height="24" alt="">
+                  <div class="reply-body">
+                    <div class="reply-meta"><strong>Hark · US-West</strong><span>Proxy · LAX</span><span class="stage-tag">Done</span></div>
+                    <p>Pair key overlap with sliding refresh token revocation and log <code>kid</code> drift alerts on edge POPs.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="composer">
+                <span>@All Members · Shared Context (412 tokens synced)</span>
+                <span class="send" aria-hidden="true">↑</span>
+              </div>
+            </div>
+
+            <!-- PANEL 2: ISOLATED ACCOUNTS -->
+            <div class="stage-panel" data-preview-panel="accounts" hidden>
+              <div class="group-head">
+                <div class="group-head-left">
+                  <strong>Muse · Meta Profiles</strong>
+                  <span class="pill-count">Isolated</span>
+                </div>
+                <span class="toolbar-mini">Max Quota ⚡</span>
+              </div>
+
+              <div class="accounts-preview-list">
+                <div class="acc-card active">
+                  <div class="acc-avatar">SG</div>
+                  <div class="acc-info">
+                    <div class="acc-top">
+                      <strong>ops-apac@studio</strong>
+                      <span class="tz-pill">Asia/Singapore</span>
+                    </div>
+                    <div class="quota-bar"><span style="width: 82%"></span></div>
+                    <div class="acc-foot"><span>82% quota left · Cookie 89d</span><span class="ok-dot">Proxy ON</span></div>
+                  </div>
+                </div>
+
+                <div class="acc-card">
+                  <div class="acc-avatar alt">US</div>
+                  <div class="acc-info">
+                    <div class="acc-top">
+                      <strong>research-west</strong>
+                      <span class="tz-pill">America/Los_Angeles</span>
+                    </div>
+                    <div class="quota-bar"><span class="warn" style="width: 19%"></span></div>
+                    <div class="acc-foot"><span>19% quota left · Resets in 4h</span><span class="ok-dot">WebRTC Safe</span></div>
+                  </div>
+                </div>
+
+                <div class="acc-card">
+                  <div class="acc-avatar api">DS</div>
+                  <div class="acc-info">
+                    <div class="acc-top">
+                      <strong>DeepSeek-API</strong>
+                      <span class="tz-pill">OpenAI Direct</span>
+                    </div>
+                    <div class="acc-foot"><span>Streaming endpoint · Ready for Group Chat</span><span class="ok-dot">Online</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- PANEL 3: REVIEW FLOW -->
+            <div class="stage-panel" data-preview-panel="review" hidden>
+              <div class="group-head">
+                <div class="group-head-left">
+                  <strong>Review Flow Pipeline</strong>
+                  <span class="pill-count">Sequential</span>
+                </div>
+                <span class="toolbar-mini">Auto-Chained</span>
+              </div>
+
+              <div class="pipeline-steps">
+                <div class="pipe-step done">
+                  <span class="pipe-num">1</span>
+                  <div>
+                    <strong>Initial Draft · Muse SG-01</strong>
+                    <p>Generates full baseline implementation plan &amp; edge constraints.</p>
+                  </div>
+                </div>
+                <div class="pipe-step done">
+                  <span class="pipe-num">2</span>
+                  <div>
+                    <strong>Cross Review · Hark US-West</strong>
+                    <p>Audits draft for race conditions, failure modes &amp; security gaps.</p>
+                  </div>
+                </div>
+                <div class="pipe-step active">
+                  <span class="pipe-num">3</span>
+                  <div>
+                    <strong>Final Summary · OpenAI API Agent</strong>
+                    <p>Synthesizes reconciled consensus directly into Shared Context.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption>Interactive simulation of Cosmox workspace modes — switch tabs above to inspect live layouts.</figcaption>
+      </figure>
+    </section>
+
+    <!-- STATS STRIP -->
+    <section class="proof-strip" aria-label="Core engineering highlights">
+      <div class="wrap proof-grid">
+        <div class="proof-item">
+          <span class="proof-value">100%</span>
+          <span class="proof-label">Per-account WebView2 storage &amp; cookie isolation</span>
+        </div>
+        <div class="proof-item">
+          <span class="proof-value">3 Modes</span>
+          <span class="proof-label">Parallel, Review Pipeline &amp; A2A Relay workflows</span>
+        </div>
+        <div class="proof-item">
+          <span class="proof-value">Zero Leaks</span>
+          <span class="proof-label">Non-proxied UDP blocked + remote DNS resolution</span>
+        </div>
+        <div class="proof-item">
+          <span class="proof-value">AES-GCM</span>
+          <span class="proof-label">End-to-end encrypted LAN QR, file &amp; WebDAV sync</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES BENTO -->
+    <section id="features" class="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-kicker">CAPABILITIES</p>
+          <h2 id="features-title">Built for operators running serious multi-account AI workflows</h2>
+          <p class="section-sub">Stop juggling browser profiles, expired cookies, and copy-pasting prompts between windows. Cosmox binds identity, network, and orchestration into one fast native shell.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card wide reveal">
+            <div class="card-badge">CORE ISOLATION</div>
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M13 17h8M17 13v8"/></svg>
+            </div>
+            <h3>True Multi-Profile Isolation</h3>
+            <p>Every Muse and Hark account runs in an isolated WebView2 user-data directory on Windows—zero cookie bleed across sessions, instant hot-switching via shortcuts.</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3>Hybrid Group Chat</h3>
+            <p>Collaborate simultaneously across web sessions, OpenAI-compatible APIs, and local CLI agents (<code>claude</code>, <code>codex</code>, <code>gemini</code>) with <code>@mention</code> routing and Shared Context.</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3>Proxy &amp; Timezone Spoofing</h3>
+            <p>Bind HTTP CONNECT proxies and explicit IANA timezones (<code>Asia/Singapore</code>, <code>America/Los_Angeles</code>) per account with automatic CDP + JS override parity.</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3>Smart Quota &amp; Auto-Failover</h3>
+            <p>Track remaining plan and token meters live. Jump straight to the highest-quota account in one click, or let Group Auto-Select pick healthy accounts automatically.</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="card-badge">CROSS-DEVICE SYNC</div>
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+            </div>
+            <h3>Encrypted Sync &amp; Updates</h3>
+            <p>Move profiles, cookies, and history cleanly across workstations via AES-GCM LAN QR, WebDAV, or portable files, plus SHA-256 verified updates.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- REAL INTERFACE SCREENSHOTS -->
+    <section id="screenshots" class="screenshots wrap" aria-labelledby="screenshots-title">
+      <div class="section-head reveal">
+        <p class="section-kicker">INSIDE THE WORKSPACE</p>
+        <h2 id="screenshots-title">See the Windows desktop interface in action</h2>
+        <p class="section-sub">Switch views below to inspect isolated profile cards, multi-agent Group Chat pipelines, and full Dark Mode telemetry.</p>
+      </div>
+
+      <div class="shot-showcase reveal">
+        <div class="shot-tabs" role="tablist" aria-label="Application screenshots">
+          <button class="shot-tab active" role="tab" aria-selected="true" data-shot-tab="workspace" type="button">
+            <strong>Isolated Profiles</strong>
+            <span>Per-account proxies, timezones &amp; quotas</span>
+          </button>
+          <button class="shot-tab" role="tab" aria-selected="false" data-shot-tab="group" type="button">
+            <strong>Group Chat Orchestrator</strong>
+            <span>Parallel, Review Flow &amp; hybrid API/CLI</span>
+          </button>
+          <button class="shot-tab" role="tab" aria-selected="false" data-shot-tab="dark" type="button">
+            <strong>Obsidian Dark Mode</strong>
+            <span>Low-glare theme for long operator sessions</span>
+          </button>
+        </div>
+
+        <figure class="shot-frame">
+          <img id="shot-active-img" src="assets/screenshot-workspace.png" alt="Cosmox Multi Account Manager isolated profiles workspace on Windows showing Muse accounts with proxy badges, Singapore and Los Angeles timezones, and quota bars" width="1920" height="1200">
+          <figcaption id="shot-active-caption">Isolated Muse accounts with bound proxies, custom IANA timezones, cookie expiry tracking, and one-click Max Quota switching.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE WORKFLOWS -->
+    <section id="workflows" class="workflows wrap" aria-labelledby="workflows-title">
+      <div class="section-head reveal">
+        <p class="section-kicker">MULTI-AGENT WORKFLOWS</p>
+        <h2 id="workflows-title">One prompt, three orchestration strategies</h2>
+        <p class="section-sub">Switch collaboration modes right inside the Group Chat composer depending on whether you need breadth, rigor, or autonomous handoffs.</p>
+      </div>
+
+      <div class="workflow-shell reveal">
+        <div class="workflow-tabs" role="tablist" aria-label="Orchestration workflow modes">
+          <button class="wf-tab active" role="tab" aria-selected="true" data-wf-tab="parallel" type="button">
+            <strong>01 · Parallel</strong>
+            <span>Compare perspectives simultaneously</span>
+          </button>
+          <button class="wf-tab" role="tab" aria-selected="false" data-wf-tab="review" type="button">
+            <strong>02 · Review Flow</strong>
+            <span>Draft → Cross Review → Final Summary</span>
+          </button>
+          <button class="wf-tab" role="tab" aria-selected="false" data-wf-tab="relay" type="button">
+            <strong>03 · A2A Relay</strong>
+            <span>Bounded <code>@mention</code> agent handoffs</span>
+          </button>
+        </div>
+
+        <div class="workflow-stage">
+          <div class="wf-panel active" data-wf-panel="parallel">
+            <div class="wf-grid">
+              <div class="wf-explain">
+                <span class="wf-tag">FAN-OUT DISCUSSION</span>
+                <h3>Broadcast to all members or <code>@auto</code>-route by quota</h3>
+                <p>Send a single question to Muse, Hark, and API/CLI agents simultaneously. Cosmox manages dedicated session bindings per member so context stays clean without manual tab flipping.</p>
+                <ul>
+                  <li>Incremental Shared Context &amp; Skills synced once per session</li>
+                  <li>Channel <code>Auto</code> picks the healthiest idle account with max remaining quota</li>
+                  <li>One-click <strong>Summarize Round</strong> pins consensus directly into memory</li>
+                </ul>
+              </div>
+              <div class="wf-diagram" aria-hidden="true">
+                <div class="diag-node root">User Prompt: "Audit caching strategy"</div>
+                <div class="diag-branches">
+                  <div class="diag-node"><img src="assets/muse.png" width="18" height="18" alt=""><span>Muse SG · Parallel reply</span></div>
+                  <div class="diag-node"><img src="assets/hark.svg" width="18" height="18" alt=""><span>Hark US · Parallel reply</span></div>
+                  <div class="diag-node"><span class="api-dot">API</span><span>Claude / DeepSeek · Streamed reply</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="wf-panel" data-wf-panel="review" hidden>
+            <div class="wf-grid">
+              <div class="wf-explain">
+                <span class="wf-tag">SEQUENTIAL CRITIQUE</span>
+                <h3>Turn first drafts into battle-tested conclusions</h3>
+                <p>Members execute in your chosen order. Stage 1 builds the initial draft, middle stages critique edge-case flaws, and the final responder synthesizes one unified plan.</p>
+                <ul>
+                  <li>Ordered target chips (<code>1·Muse</code>, <code>2·Hark</code>, <code>3·API</code>) make pipeline sequence explicit</li>
+                  <li>Large prior drafts auto-package into <code>.md</code> attachments or structured fallbacks</li>
+                  <li>Ideal for architecture reviews, legal/contract vetting, and code audits</li>
+                </ul>
+              </div>
+              <div class="wf-diagram" aria-hidden="true">
+                <div class="diag-stack">
+                  <div class="diag-node"><strong>Stage 1 · Initial Draft</strong><span>First selected member creates baseline</span></div>
+                  <div class="diag-arrow">↓</div>
+                  <div class="diag-node"><strong>Stage 2 · Cross Review</strong><span>Second agent inspects omissions &amp; risks</span></div>
+                  <div class="diag-arrow">↓</div>
+                  <div class="diag-node accent"><strong>Stage 3 · Final Summary</strong><span>Actionable consensus ready to pin</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="wf-panel" data-wf-panel="relay" hidden>
+            <div class="wf-grid">
+              <div class="wf-explain">
+                <span class="wf-tag">AGENT-TO-AGENT RELAY</span>
+                <h3>Autonomous multi-hop delegation with loop guards</h3>
+                <p>Agents explicitly hand off edge questions by ending replies with an <code>@member</code> tag. Cosmox enforces your configurable <code>1–3 Hop</code> cap and anti-loop visited tracking.</p>
+                <ul>
+                  <li>Prevents circular ping-pong via visited-member tracking</li>
+                  <li>Lets a generalist hand off specialized verification to a DeepSeek/CLI specialist</li>
+                  <li>Every hop renders chronologically with depth indicators in Group Chat</li>
+                </ul>
+              </div>
+              <div class="wf-diagram" aria-hidden="true">
+                <div class="diag-stack">
+                  <div class="diag-node"><strong>Hop 0 · Primary Responder</strong><span>Answers core task, tags <code>@CodeAuditor</code></span></div>
+                  <div class="diag-arrow">↓</div>
+                  <div class="diag-node"><strong>Hop 1 · @CodeAuditor</strong><span>Verifies implementation &amp; tags <code>@SecurityCheck</code></span></div>
+                  <div class="diag-arrow">↓</div>
+                  <div class="diag-node accent"><strong>Hop Cap · 1–3 Hops Enforced</strong><span>Clean stop with full auditable trail</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HARDENING BAND -->
+    <section id="security" class="security-band" aria-labelledby="security-title">
+      <div class="wrap security-inner">
+        <div class="security-copy reveal">
+          <p class="section-kicker light">ANTI-LEAK &amp; ANTI-BAN HARDENING</p>
+          <h2 id="security-title">Engineered so isolated sessions stay truly separate</h2>
+          <p>Multiple accounts trigger flags when browser fingerprints, UDP candidates, DNS lookups, or simultaneous same-proxy traffic overlap. Cosmox hardens every layer under the hood.</p>
+        </div>
+
+        <div class="security-matrix reveal">
+          <div class="sec-card">
+            <span class="sec-code">PROXY + DNS</span>
+            <h3>Remote Resolution Enforced</h3>
+            <p>Per-account HTTP CONNECT proxies paired with Chromium <code>--host-resolver-rules</code> and <code>--disable-quic</code> prevent local ISP DNS leaks.</p>
+          </div>
+          <div class="sec-card">
+            <span class="sec-code">WEBRTC GUARD</span>
+            <h3>Zero Real-IP Exposure</h3>
+            <p>Strict <code>disable_non_proxied_udp</code> policy plus proactive runtime permission denial blocks WebRTC &amp; geolocation leaks automatically.</p>
+          </div>
+          <div class="sec-card">
+            <span class="sec-code">TIMEZONE SYNC</span>
+            <h3>Matched Locale Identity</h3>
+            <p>Overrides <code>Intl.DateTimeFormat</code>, <code>Date</code> offsets, and WebView2 CDP timezone per profile so proxy exit region matches browser clock.</p>
+          </div>
+          <div class="sec-card">
+            <span class="sec-code">WARM SLOT SHIELD</span>
+            <h3>Same-Proxy Eviction</h3>
+            <p>Detects accounts sharing an upstream proxy and manages warm-slot eviction + jittered polling to avoid concurrent fingerprint collisions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOWNLOAD CENTER -->
+    <section id="download" class="wrap download-section" aria-labelledby="download-title">
+      <div class="download-card reveal">
+        <div class="download-top">
+          <div>
+            <p class="section-kicker">DOWNLOAD COSMOX</p>
+            <h2 id="download-title">Start your 7-day workspace trial</h2>
+            <p class="download-desc">Evaluate the complete multi-account workspace locally for 7 days—no registration needed. Once your trial ends, unlock the Full version via WhatsApp while keeping all saved profiles, groups, and history intact.</p>
+          </div>
+
+          <div class="platform-pill">
+            <strong>Windows x64 Setup</strong>
+            <span>WebView2 Bundled</span>
+          </div>
+        </div>
+
+        <div class="download-meta-grid">
+          <div class="meta-box">
+            <span>Package</span>
+            <strong id="dl-package">Cosmox-4.0.1-x64-Setup.exe</strong>
+          </div>
+          <div class="meta-box">
+            <span>Release &amp; Size</span>
+            <strong id="dl-size">298.7 MiB (WebView2 bundled)</strong>
+          </div>
+          <div class="meta-box">
+            <span>License Mode</span>
+            <strong id="dl-license">7-day full evaluation · Local data preserved</strong>
+          </div>
+        </div>
+
+        <div class="actions">
+          <a id="dl-primary-btn" class="button primary" href="downloads/Cosmox-4.0.1-x64-Setup.exe" download>
+            <span id="dl-primary-label">Download Windows Trial</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+          <a class="button secondary" href="https://wa.me/919027748599" target="_blank" rel="noopener noreferrer">
+            <span>Contact on WhatsApp for Full Version</span>
+          </a>
+        </div>
+
+        <details class="checksum" open>
+          <summary>Verified SHA-256 Checksum</summary>
+          <div class="checksum-box">
+            <code id="dl-sha256">11fb6ad02130b73c67a9923ad7ad71b29d4a4158bacec464619517f8a9501600</code>
+            <button id="copy-sha-btn" class="copy-btn" type="button" aria-label="Copy SHA-256 checksum">Copy Hash</button>
+          </div>
+        </details>
+
+        <div class="faq-list">
+          <details>
+            <summary>What happens when the 7-day trial ends?</summary>
+            <p>Access to the workspace locks cleanly without wiping your profiles, proxies, cookies, or Group Chat logs. Upgrading to the Full build restores your entire local vault immediately.</p>
+          </details>
+          <details>
+            <summary>How do I verify my download integrity on Windows?</summary>
+            <p>Run <code>certutil -hashfile Cosmox-4.0.1-x64-Setup.exe SHA256</code> in Command Prompt or PowerShell's <code>Get-FileHash</code> and confirm it matches the checksum above.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <span class="brand-mark small"><img src="assets/app-logo.png" width="24" height="24" alt="Cosmox Multi Account Manager logo"></span>
+          <span><strong>Cosmox</strong> Multi Account Manager</span>
+        </a>
+        <p class="footer-note">Isolated multi-account AI workspace for Windows. Apache License 2.0.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Capabilities</a>
+        <a href="#workflows">Workflows</a>
+        <a href="#security">Isolation</a>
+        <a href="https://wa.me/919027748599" target="_blank" rel="noopener noreferrer">WhatsApp Support</a>
+        <a href="https://www.instagram.com/akb_cosmos/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
