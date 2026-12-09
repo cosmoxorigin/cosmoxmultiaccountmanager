@@ -24,17 +24,67 @@ Running multiple AI accounts inside standard browser profiles causes cookie blee
 
 ## Screenshots
 
-### Isolated Profiles, Proxies & Live Quota Tracking
+All screenshots use demo accounts and sample conversations.
 
-![Cosmox Multi Account Manager — Isolated Profiles Workspace](https://cosmoxmultiaccountmanager.cosmoxorigin.com/assets/screenshot-workspace.png)
+### 1. Account workspace
 
-### Multi-Agent Group Chat (`Review Flow` · Web + OpenAI API + Local CLI)
+![Muse accounts in the sidebar with one account expanded](docs/screenshots/01-account-workspace.png)
 
-![Cosmox Multi Account Manager — Group Chat Orchestrator](https://cosmoxmultiaccountmanager.cosmoxorigin.com/assets/screenshot-group-chat.png)
+Select an account in the sidebar to open its session. Expand its row to see timezone, plan usage, and cookie expiry.
 
-### Obsidian Dark Mode
+### 2. Account health
 
-![Cosmox Multi Account Manager — Dark Mode Workspace](https://cosmoxmultiaccountmanager.cosmoxorigin.com/assets/screenshot-dark-mode.png)
+![Account Health showing the status and available actions for six demo accounts](docs/screenshots/02-account-health.png)
+
+Find accounts that need attention. Search by name, email, or tag, then filter by provider or sign-in status.
+
+### 3. Group chat in Parallel mode
+
+![Three members replying separately to the same newsletter question](docs/screenshots/03-group-chat.png)
+
+One question gets three independent answers. Choose Recipients before sending to decide who receives it.
+
+### 4. Review Flow
+
+![A welcome message going through Initial Draft, Cross Review, and Final Summary](docs/screenshots/04-review-flow.png)
+
+The first member writes a draft, the second reviews it, and the third produces the final version.
+
+### 5. A2A Relay in dark mode
+
+![A Design Desk member mentioning Field Notes for a follow-up](docs/screenshots/05-relay-dark.png)
+
+A member asks @Field Notes to review the navigation. Max Hops limits how many times the task can be passed on.
+
+### 6. Group members
+
+![Edit Design Desk dialog with a group name and member checkboxes](docs/screenshots/06-group-members.png)
+
+Rename a group or change who belongs to it from Edit Members.
+
+### 7. Shared skills
+
+![Shared Skills tab with the Plain-language edit skill enabled](docs/screenshots/07-shared-skills.png)
+
+Save instructions that group members should reuse, like the Plain-language edit skill.
+
+### 8. API and local CLI agents
+
+![Configuration form for an external API or local command-line agent](docs/screenshots/08-api-cli-agents.png)
+
+Set up an external API or local command-line member for group chats.
+
+### 9. Backup and recovery
+
+![Encrypted Backup File tab with email export and backup restore controls](docs/screenshots/09-backup-and-recovery.png)
+
+Export the email list as CSV, or export an encrypted restorable backup.
+
+### 10. Memory and performance
+
+![Desktop Settings with Memory & Performance expanded](docs/screenshots/10-memory-and-performance.png)
+
+Set how many account sessions stay ready and how long an idle session stays open.
 
 ---
 
