@@ -4,6 +4,7 @@
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-b03a13?style=flat-square)](https://cosmoxmultiaccountmanager.cosmoxorigin.com/)
 [![License](https://img.shields.io/badge/License-Apache--2.0-1e1512?style=flat-square)](https://cosmoxmultiaccountmanager.cosmoxorigin.com/)
+[![Visitors](https://visitor-badge.laobi.icu/badge?page_id=cosmoxorigin.cosmoxmultiaccountmanager&left_text=Visitors)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager)
 
 - **Official Website:** https://cosmoxmultiaccountmanager.cosmoxorigin.com/
 - **Download Windows Trial:** [Cosmox Trial Setup for Windows x64 (WebView2 Bundled)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/8.0.0.7/Cosmox-8.0.0.7-x64-Setup.exe)
@@ -159,3 +160,11 @@ Collaborate across **Muse**, **Hark**, **OpenAI-compatible REST endpoints** (Dee
 - **Full Version Upgrade:** https://wa.me/919027748599
 - **Instagram:** https://www.instagram.com/akb_cosmos/
 - **License:** Apache License 2.0
+
+---
+
+## Visitors & Growth
+
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=cosmoxorigin.cosmoxmultiaccountmanager&left_text=Total%20Visitors)
+
+[![Star History Chart](https://api.star-history.com/svg?repos=cosmoxorigin/cosmoxmultiaccountmanager&type=Date)](https://star-history.com/#cosmoxorigin/cosmoxmultiaccountmanager&Date)
