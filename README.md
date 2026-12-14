@@ -163,8 +163,9 @@ Collaborate across **Muse**, **Hark**, **OpenAI-compatible REST endpoints** (Dee
 
 ---
 
-## Visitors & Growth
+## Growth
 
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=cosmoxorigin.cosmoxmultiaccountmanager&left_text=Total%20Visitors)
+![Daily Visitors](https://raw.githubusercontent.com/cosmoxorigin/cosmoxmultiaccountmanager/main/docs/visitors-chart.svg)
+
 
 [![Star History Chart](https://api.star-history.com/svg?repos=cosmoxorigin/cosmoxmultiaccountmanager&type=Date)](https://star-history.com/#cosmoxorigin/cosmoxmultiaccountmanager&Date)
