@@ -7,7 +7,7 @@
 [![Visitors](https://visitor-badge.laobi.icu/badge?page_id=cosmoxorigin.cosmoxmultiaccountmanager&left_text=Visitors)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager)
 
 - **Official Website:** https://cosmoxmultiaccountmanager.cosmoxorigin.com/
-- **Download Windows Trial:** [Cosmox Trial Setup for Windows x64 (WebView2 Bundled)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/8.0.0.7/Cosmox-8.0.0.7-x64-Setup.exe)
+- **Download Windows Trial:** [Cosmox Trial Setup for Windows x64 (WebView2 Bundled)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v8.0.0.8/Cosmox-8.0.0.8-x64-Setup.exe)
 - **Full License / Support:** [Message on WhatsApp](https://wa.me/919027748599)
 
 ---
@@ -126,9 +126,9 @@ Collaborate across **Muse**, **Hark**, **OpenAI-compatible REST endpoints** (Dee
 | Property | Value |
 | --- | --- |
 | Package | Windows x64 Setup, WebView2 Runtime included |
-| Size | `325,353,219` bytes (`310.3 MiB`) |
+| Size | `325,359,048` bytes (`310.3 MiB`) |
 | Trial | 7-day full workspace evaluation; local data preserved after expiry |
-| Direct Download | https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/8.0.0.7/Cosmox-8.0.0.7-x64-Setup.exe |
+| Direct Download | https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v8.0.0.8/Cosmox-8.0.0.8-x64-Setup.exe |
 
 
 ---
