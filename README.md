@@ -1,156 +1,153 @@
-# Cosmox Multi Account Manager (Windows x64)
+# Cosmox Multi Account Manager
 
-> **One workspace for every AI account.** Run completely isolated **Muse**, **Hark**, OpenAI-compatible APIs, and local CLI agents side by side, with per-account HTTP CONNECT proxies, WebRTC/DNS anti-leak hardening, timezone spoofing, live quota tracking, and encrypted sync.
+**Windows 10 & 11 · x64 · v9.0.0.1** &nbsp; | &nbsp; [Download Windows Setup](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.1/Cosmox-9.0.0.1-x64-Setup.exe) · [Latest release](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/latest) · [Website](https://cosmoxmultiaccountmanager.cosmoxorigin.com/)
 
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-b03a13?style=flat-square)](https://cosmoxmultiaccountmanager.cosmoxorigin.com/)
-[![License](https://img.shields.io/badge/License-Apache--2.0-1e1512?style=flat-square)](https://cosmoxmultiaccountmanager.cosmoxorigin.com/)
-[![Visitors](https://visitor-badge.laobi.icu/badge?page_id=cosmoxorigin.cosmoxmultiaccountmanager&left_text=Visitors)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager)
+Keep your AI accounts in separate browser profiles, compare replies in one conversation and assign work to people or AI accounts. **AI Hub** shows which accounts are ready, which tasks are due and how much worker capacity is available.
 
-- **Official Website:** https://cosmoxmultiaccountmanager.cosmoxorigin.com/
-- **Download Windows Trial:** [Cosmox Trial Setup for Windows x64 (WebView2 Bundled)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v8.0.0.8/Cosmox-8.0.0.8-x64-Setup.exe)
-- **Full License / Support:** [Message on WhatsApp](https://wa.me/919027748599)
+![AI Hub dashboard showing available browser accounts, a recommended account, deadlines and tool health](docs/screenshots/v9/dashboard.png)
 
----
+[Get started](#get-started) · [Accounts](#accounts-and-quotas) · [AI tools](#ai-tools-and-group-chat) · [Company](#company-workspace) · [Automation](#automation-and-monitoring) · [Notes](#global-notebook) · [Backups](#backup-and-recovery) · [Updates](#windows-updates)
 
-## What it does
+> The screenshots show the v9.0.0.1 Windows interface with sample accounts, tasks and usage data. Provider features and quota reporting vary by account.
 
-Running multiple AI accounts inside standard browser profiles causes cookie bleed, session logouts, mixed WebRTC/DNS fingerprints, and endless tab switching. **Cosmox Multi Account Manager** isolates every account at the WebView2 container, network, and timezone layers, then unifies them inside one multi-agent command center.
+## Get started
 
-- **Isolated sessions:** every Muse and Hark account runs in its own WebView2 user-data directory. Zero cookie bleed, instant hot-switching.
-- **One prompt, many agents:** broadcast to web sessions, OpenAI-compatible APIs, and local CLI agents (`claude`, `codex`, `gemini`) in a single Group Chat.
-- **Stay undetected:** per-account proxies, remote DNS, WebRTC guard, and timezone matching keep sessions truly separate.
-- **Never lose work:** encrypted vault sync moves profiles, cookies, and history across machines.
+1. Install Cosmox and choose a platform in the left sidebar. Select **+ Add**, sign in and give your profile a name.
+2. Open the account to work in its WebView. Use **Ctrl+K** to find an account or **Ctrl+B** to hide the sidebar.
+3. Hover over or click the **gear** at the bottom left. Choose **Health** to review sign-ins, **AI Hub** to compare accounts, or **Company** to assign work. Press **Esc** to close the menu.
 
----
+![The gear menu with AI Hub, Health, Pools, Brain, Company, Notes, Sync, Settings and Update](docs/screenshots/v9/tools.png)
 
-## Screenshots
+## Accounts and quotas
 
-All screenshots use demo accounts and sample conversations.
-
-### 1. Account workspace
-
-![Muse accounts in the sidebar with one account expanded](docs/screenshots/01-account-workspace.png)
-
-Select an account in the sidebar to open its session. Expand its row to see timezone, plan usage, and cookie expiry.
-
-### 2. Account health
-
-![Account Health showing the status and available actions for six demo accounts](docs/screenshots/02-account-health.png)
-
-Find accounts that need attention. Search by name, email, or tag, then filter by provider or sign-in status.
-
-### 3. Group chat in Parallel mode
-
-![Three members replying separately to the same newsletter question](docs/screenshots/03-group-chat.png)
-
-One question gets three independent answers. Choose Recipients before sending to decide who receives it.
-
-### 4. Review Flow
-
-![A welcome message going through Initial Draft, Cross Review, and Final Summary](docs/screenshots/04-review-flow.png)
-
-The first member writes a draft, the second reviews it, and the third produces the final version.
-
-### 5. A2A Relay in dark mode
-
-![A Design Desk member mentioning Field Notes for a follow-up](docs/screenshots/05-relay-dark.png)
-
-A member asks @Field Notes to review the navigation. Max Hops limits how many times the task can be passed on.
-
-### 6. Group members
-
-![Edit Design Desk dialog with a group name and member checkboxes](docs/screenshots/06-group-members.png)
-
-Rename a group or change who belongs to it from Edit Members.
-
-### 7. Shared skills
-
-![Shared Skills tab with the Plain-language edit skill enabled](docs/screenshots/07-shared-skills.png)
-
-Save instructions that group members should reuse, like the Plain-language edit skill.
-
-### 8. API and local CLI agents
-
-![Configuration form for an external API or local command-line agent](docs/screenshots/08-api-cli-agents.png)
-
-Set up an external API or local command-line member for group chats.
-
-### 9. Backup and recovery
-
-![Encrypted Backup File tab with email export and backup restore controls](docs/screenshots/09-backup-and-recovery.png)
-
-Export the email list as CSV, or export an encrypted restorable backup.
-
-### 10. Memory and performance
-
-![Desktop Settings with Memory & Performance expanded](docs/screenshots/10-memory-and-performance.png)
-
-Set how many account sessions stay ready and how long an idle session stays open.
-
----
-
-## Key Features
-
-### 1. Isolated Multi-Account Sessions & Quota Control
-
-- **Dedicated WebView2 Profiles:** separate user-data directories, local storage, and cookie jars per account, with instant keyboard switching.
-- **Smart Quota Dashboard:** live tracking of remaining plan/token quotas with one-click **Max Quota** switching and descending quota sort.
-- **Cookie Portability:** copy, import, and export session cookies per isolated container cleanly.
-
-### 2. Anti-Leak & Network Fingerprint Hardening
-
-- **Per-Account Proxy Binding:** route each profile through an independent `HTTP CONNECT` proxy.
-- **Remote DNS & QUIC Enforcement:** Chromium `--host-resolver-rules` and `--disable-quic` block local ISP DNS leaks.
-- **WebRTC & Permission Guard:** enforces `disable_non_proxied_udp` and blocks runtime geolocation, camera, and mic leak vectors.
-- **Timezone Spoofing Parity:** matches IANA timezone (`Asia/Singapore`, `America/Los_Angeles`, etc.) across CDP and JavaScript `Intl`/`Date` APIs.
-- **Same-Proxy Warm-Slot Eviction:** automatically manages warm-slot eviction and jittered polling when multiple profiles share an upstream proxy.
-
-### 3. Multi-Agent Group Chat & AI Orchestration
-
-Collaborate across **Muse**, **Hark**, **OpenAI-compatible REST endpoints** (DeepSeek, OpenRouter, Ollama, custom vLLM), and **local CLI agents** (`claude`, `codex`, `gemini`) in one workspace:
-
-- **Parallel Broadcast Mode:** send one prompt to selected members, or let `@auto` choose the highest-quota healthy account per channel.
-- **Review Flow Pipeline:** ordered sequential collaboration (`Initial Draft -> Cross Review -> Final Summary`) with automatic large-draft attachment spillover.
-- **A2A Relay Mode:** bounded (`1-3` hops) `@mention` handoffs between specialist agents with anti-loop tracking.
-- **Shared Context & Skills:** sync background context, role assignments, and prompt presets incrementally across bound sessions; pin round conclusions with one click.
-
-### 4. End-to-End Encrypted Sync & Verified Updates
-
-- **AES-GCM Encrypted Vault Sync:** move profiles, cookies, and workspace state across Windows machines using **LAN QR Share**, encrypted **WebDAV**, or portable `.maam` files.
-- **SHA-256 Verified Updater:** built-in HTTPS manifest and direct installer verification.
-
----
-
-## Download & Verify
-
-| Property | Value |
+| Goal | Where to go |
 | --- | --- |
-| Package | Windows x64 Setup, WebView2 Runtime included |
-| Size | `325,359,048` bytes (`310.3 MiB`) |
-| Trial | 7-day full workspace evaluation; local data preserved after expiry |
-| Direct Download | https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v8.0.0.8/Cosmox-8.0.0.8-x64-Setup.exe |
+| Separate workspaces | Each account has its own WebView2 profile and local browser storage. Use names, tags and pins to organize accounts. |
+| Check remaining usage | Account cards show available plan and extra token information when reported. Use **Max Quota** or **Sort by Quota** to compare accounts. |
+| Find a working account | **Health** shows expired sign-ins, quota issues, cookie expiry and suggested alternatives. Refresh quotas, filter by platform or export signed-in emails as CSV. |
+| Choose by role | **AI Hub → Smart Switch** filters by tool, company and role. It prioritizes eligible favorites, remaining quota and recent checks. You choose when to open the account. |
+| Manage connections | **Accounts** shows browser profiles and API or local connections, status, active jobs and recent checks. Filter by issue, check a connection, or edit tags and company links. |
+| Add several connections | Use **Import / Export** for account profiles or **Bulk Connect** to preview a CSV before importing supported connections. |
+| Control memory | Use **Keep Alive** for frequently used accounts. Memory settings control how inactive WebViews are kept or put to sleep. |
+| Configure networking | **Pools** manages shared proxy settings, manual nodes, subscriptions, connectivity tests and linked account time zones. The app reports connectivity changes and checks for recovery. |
 
+![Quota and sign-in dashboard with account filters, alerts and switch actions](docs/screenshots/v9/health.png)
 
----
+<details>
+<summary>See Smart Switch, account details and provider health</summary>
+
+![Smart Switch lists ready profiles by tool, company and role](docs/screenshots/v9/hub-smart.png)
+![Account and connection filters with status, workload and available actions](docs/screenshots/v9/hub-accounts.png)
+![Provider health and individual accounts that need attention](docs/screenshots/v9/hub-health.png)
+
+</details>
+
+## AI tools and group chat
+
+| Connection | Examples and use |
+| --- | --- |
+| Browser profiles | Muse, Instinct, Grok Bot, Hark, Cue, Xiaodou, Dot and ChatGPT. Open the provider in its own session. Browser support alone does not guarantee group chat or automation support. |
+| Model endpoints | **Brain** includes presets for OpenAI, OpenRouter, Gemini-compatible endpoints, DeepSeek, Ollama and Magpie. Configure a model and base URL, then supply an API key if required. |
+| Local tools | Connect a configured CLI agent such as Claude, Codex or Gemini. Use **MCP Extensions** for compatible tools and **Desktop Control** for supported computer-use models. |
+
+**Group chat** brings supported web accounts, API models and local agents into one thread. For example, ask two members to propose a newsletter, have a reviewer compare the drafts and save the final version to Notes.
+
+- **Parallel** sends a prompt to selected members so you can compare independent answers. Use `@auto` for eligible account selection where supported.
+- **Review Flow** runs ordered steps such as initial draft, cross review and final summary.
+- **A2A Relay** lets members hand off work through mentions with a limit on follow-ups.
+- **Shared knowledge** keeps team context, member roles, skills, prompt templates and pinned conclusions available across rounds.
+- **Direct chat** supports saved prompts, attachments and saving replies as notes where the connection allows it. Review tool permissions per account.
+
+<details>
+<summary>See Built-in Brain and model configuration</summary>
+
+![Built-in Brain model presets, model selection, vision, Desktop Control and MCP Extensions](docs/screenshots/v9/brain.png)
+
+</details>
+
+## Company Workspace
+
+Build a reporting tree for each company. Add a founder, people and linked AI accounts. Define reusable roles, departments, responsibilities and backup members. Switch between chart and list, search by name or tag, and pan or zoom larger charts.
+
+![Organization chart for a sample studio showing the founder, team members and a linked AI account](docs/screenshots/v9/company.png)
+
+- **Assets** records websites, pages and channels with a human owner, assigned helper and backup.
+- **Tasks** tracks assignees, owners, reviewers, deadlines, priorities, blockers, briefs and outputs. The reference field stores a link or path as text.
+- **Activity and backups** help you review changes and restore earlier company data. A missing linked account can be relinked without recreating the member.
+- **AI Hub → Tasks** groups work by stage. Open the corresponding company to edit a task. Assigning a task to an AI account does not send it a prompt.
+
+![Task board with example assignments in To do, In progress, In review, Blocked and Done](docs/screenshots/v9/hub-tasks.png)
+
+## Automation and monitoring
+
+A **browser account** opens for interactive work. A **worker** is an API or local connection configured to process jobs. A ready browser account does not add worker capacity.
+
+1. **Providers and worker pools** — configure a compatible connection, attach it to a pool and check its status.
+2. **Load Balancer** — choose round robin or least busy, preview the route and dispatch a single job or batch. Optional autoscaling operates within the pool's configured limits.
+3. **Routes and Queue & Jobs** — configure fallback routes and inspect waiting, running, completed or failed jobs.
+4. **Live Map** — inspect the scheduler, connections, capacity and queue. **Analytics** shows usage and **Notifications** collects incidents that need attention.
+
+![Live Map showing the scheduler, interactive profiles, worker pool and connection activity](docs/screenshots/v9/hub-map.png)
+
+<details>
+<summary>See the load balancer and batch dispatcher</summary>
+
+![Worker pool capacity, routing policy and batch dispatch controls](docs/screenshots/v9/hub-balancer.png)
+
+</details>
+
+## Global Notebook
+
+Search titles, note text and tags. Edit alongside the list, pin a note, preview Markdown, copy text or export a Markdown file. Insert notes into a conversation or add them to group context. **AI notebook access** controls whether supported direct and group chats can read or write notes.
+
+![Global Notebook with tagged notes and a launch brief open in the editor](docs/screenshots/v9/notes.png)
+
+## Backup and recovery
+
+| Data | Backup and restore |
+| --- | --- |
+| Accounts | In **Sync**, create a password-protected `.maam` backup. Select all accounts and include Company if needed. Keep the password separately. LAN sharing and WebDAV sync are also available. |
+| Company | **Company → Backups** offers local recovery points, restore previews, a second backup folder and portable `.cosmox` exports. When moving PCs, restore accounts first, then company data and review links. |
+| AI Hub | **Backup & Recovery** keeps jobs and configuration in separate local database snapshots. Create a manual copy or use scheduled backups. The newest ten scheduled copies are retained. Review paused jobs after restoring. |
+
+![AI Hub backup page with encrypted account backup, company recovery points and Hub backup controls](docs/screenshots/v9/hub-backups.png)
+
+## Windows updates
+
+**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.1 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.1/Cosmox-9.0.0.1-x64-Setup.exe) once.
+
+Starting with **v9.0.0.1**, Windows checks the official GitHub Releases feed directly. The updater checks the stable release tag, installer, size and SHA-256. Automatic setup gives a 30-second warning. Choose **Later**, skip an optional version or turn off automatic setup under **Update**. Windows Setup remains interactive.
+
+This release also fixes manager permissions for showing downloads, cancelling transfers and opening account recovery.
+
+| Windows x64 installer | v9.0.0.1 |
+| --- | --- |
+| File | `Cosmox-9.0.0.1-x64-Setup.exe` |
+| Size | 310.69 MiB · 325,785,251 bytes |
+| Publisher signature | Unsigned |
+| Requirements | Windows 10 or 11 x64, WebView2 runtime (bundled), internet for online providers, sync and updates |
+
+<details>
+<summary>Verify the v9.0.0.1 download with PowerShell</summary>
+
+Run this in the folder containing the downloaded installer.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.1-x64-Setup.exe'
+```
+
+Expected SHA-256
+
+```text
+C96739131AD29F3A80433C9EA3D7572A6F50A88F52C3C1636D63985DEEC9DB02
+```
+
+</details>
 
 ## Trial & Full Version
 
 - **Trial (7 days):** the complete workspace, no registration needed. When the trial ends, access locks cleanly without wiping your profiles, proxies, cookies, or Group Chat logs.
 - **Full version:** unlock via WhatsApp ([wa.me/919027748599](https://wa.me/919027748599)). All saved profiles, groups, and history stay intact.
-
----
-
-## System Requirements
-
-- Windows 10 / 11, 64-bit
-- WebView2 Runtime (bundled with the installer)
-- Internet connection for account sessions and sync
-
----
-
-## Use Cases & Supported Stack
-
-`multi-account AI manager` · `anti-detect AI workspace` · `Muse multi account` · `Hark account switcher` · `isolated WebView2 sessions` · `per-account HTTP proxy browser` · `WebRTC leak protection Windows` · `multi-LLM group chat` · `OpenAI API + local CLI orchestration` · `AES-GCM WebDAV profile sync`
 
 ---
 
