@@ -1,22 +1,72 @@
-# Cosmox Multi Account Manager
+# Cosmox Multi Account Manager for Windows
 
-**Windows 10 & 11 · x64 · v9.0.0.1** &nbsp; | &nbsp; [Download Windows Setup](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.1/Cosmox-9.0.0.1-x64-Setup.exe) · [Latest release](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/latest) · [Website](https://cosmoxmultiaccountmanager.cosmoxorigin.com/)
+**Manage multiple AI accounts, compare model responses and organize team assignments in one Windows app.** Cosmox keeps separate WebView2 profiles for work and personal sessions. Open ChatGPT, Muse or Hark from the sidebar, or add Claude, Gemini, DeepSeek and other HTTPS sites with a preset.
 
-Keep your AI accounts in separate browser profiles, compare replies in one conversation and assign work to people or AI accounts. **AI Hub** shows which accounts are ready, which tasks are due and how much worker capacity is available.
+[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.1-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.1/Cosmox-9.0.0.1-x64-Setup.exe)
+[![Latest GitHub release](https://img.shields.io/github/v/release/cosmoxorigin/cosmoxmultiaccountmanager?label=Latest&style=for-the-badge)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/latest)
 
-![AI Hub dashboard showing available browser accounts, a recommended account, deadlines and tool health](docs/screenshots/v9/dashboard.png)
+**Windows 10 / 11 x64** · **7-day trial** · **WebView2 included** · [Check the installer checksum](#windows-updates)
 
-[Get started](#get-started) · [Accounts](#accounts-and-quotas) · [AI tools](#ai-tools-and-group-chat) · [Company](#company-workspace) · [Automation](#automation-and-monitoring) · [Notes](#global-notebook) · [Backups](#backup-and-recovery) · [Updates](#windows-updates)
+[Supported AI websites](#supported-ai-websites) · [First account](#get-started) · [Quota dashboard](#accounts-and-quotas) · [Group chat](#ai-tools-and-group-chat) · [Company](#company-workspace) · [Automation](#automation-and-monitoring) · [Notes](#global-notebook) · [Backup](#backup-and-recovery)
 
-> The screenshots show the v9.0.0.1 Windows interface with sample accounts, tasks and usage data. Provider features and quota reporting vary by account.
+## What you can do
+
+| If you want to… | Start here |
+| --- | --- |
+| **Separate client and personal logins** | Give each account its own profile, name, tags and optional network settings. |
+| **Find an available account** | Check sign-in status and reported quotas, then use Smart Switch to open a suitable profile. |
+| **Compare answers to one prompt** | Use Group Chat with compatible accounts and agents. Choose parallel answers, a review sequence or a handoff. |
+| **Track a project** | Link accounts to team roles, assign tasks, follow deadlines and save drafts in the Global Notebook. |
+| **Run batches of jobs** | Connect API or local workers, preview routes and monitor the queue in AI Hub. |
+
+![Cosmox AI Hub on Windows showing the recommended account, team deadlines and provider health](docs/screenshots/v9/dashboard.png)
+
+## Supported AI websites
+
+### Built-in sidebar entries
+
+Choose one of these eight entries and select **+ Add**. The links below are the entry addresses configured in Cosmox v9.0.0.1.
+
+| Sidebar entry | Website | Where it opens |
+| --- | --- | --- |
+| **ChatGPT** | [chatgpt.com](https://chatgpt.com/) | Main ChatGPT workspace |
+| **Muse** | [muse.ai](https://muse.ai/) | Muse workspace |
+| **Hark** | [app.hark.com](https://app.hark.com/) | Hark web app |
+| **Instinct** | [app.instinct.com](https://app.instinct.com/) | Instinct web app |
+| **Grok Bot** | [x.com/i/chat](https://x.com/i/chat) | Chat on X. For grok.com, use the Grok preset below. |
+| **Cue** | [cue.im](https://cue.im/) | Cue desktop sign-in flow |
+| **Xiaodou** | [doubao.com](https://www.doubao.com/) | Doubao web app |
+| **Dot** | [chatgpt.com/dots](https://chatgpt.com/dots) | Separate shortcut to the Dots page on ChatGPT |
+
+### Custom AI site presets
+
+Use the **+** button in the platform rail to open **Custom isolated sites**. Choose a preset to fill in the entry URL and related sign-in domains.
+
+| Preset | Entry URL | Preset | Entry URL |
+| --- | --- | --- | --- |
+| **Claude** | [claude.ai](https://claude.ai/) | **Gemini** | [gemini.google.com](https://gemini.google.com/) |
+| **DeepSeek** | [chat.deepseek.com](https://chat.deepseek.com/) | **Kimi** | [kimi.moonshot.cn](https://kimi.moonshot.cn/) |
+| **Grok** | [grok.com](https://grok.com/) | **ChatGPT** | [chatgpt.com](https://chatgpt.com/) |
+
+**Example — add Google Gemini.** Select **Gemini**, review the Google sign-in domain, then choose **+ Add custom site**. Select the new site in the rail and create a profile for each account you want to use.
+
+![Adding Google Gemini through the custom AI website presets in Cosmox](docs/screenshots/v9/custom-sites.png)
+
+> **Can I add another website?** Enter its name and HTTPS address, plus any sign-in domains the site requires. Some sites restrict embedded browsers or require separate access. A site preset opens a browser profile. Quota tracking, direct chat, group chat and automated jobs each require provider-specific support. ChatGPT appears in both lists.
 
 ## Get started
 
-1. Install Cosmox and choose a platform in the left sidebar. Select **+ Add**, sign in and give your profile a name.
-2. Open the account to work in its WebView. Use **Ctrl+K** to find an account or **Ctrl+B** to hide the sidebar.
-3. Hover over or click the **gear** at the bottom left. Choose **Health** to review sign-ins, **AI Hub** to compare accounts, or **Company** to assign work. Press **Esc** to close the menu.
+1. **Install.** [Download the Windows installer](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/latest) and choose the x64 Setup EXE under **Assets**. The v9.0.0.1 installer is unsigned. [Verify its SHA-256](#windows-updates) before opening it.
+2. **Choose a site.** Select a built-in provider or add a custom site. Click **+ Add** and choose a recognizable name such as *Editorial* or *Research*.
+3. **Sign in.** Leave the proxy and time zone at their defaults unless you need a specific configuration. Choose **Create and open**, then sign in on the provider's page.
+4. **Add a second account.** Repeat the process under the same provider. Use **Ctrl+K** to search accounts or **Ctrl+B** to hide the sidebar.
+5. **Open your tools.** Hover over or click the **gear** at the bottom left. Choose **Health** to check sessions, **AI Hub** for recommendations or **Company** to assign work. Press **Esc** to close the menu.
 
-![The gear menu with AI Hub, Health, Pools, Brain, Company, Notes, Sync, Settings and Update](docs/screenshots/v9/tools.png)
+| Create a profile | Switch between accounts |
+| :---: | :---: |
+| <img src="docs/screenshots/v9/profile.png" width="400" alt="Add Muse account with display name, proxy, time zone and tool approval options"> | <img src="docs/screenshots/v9/accounts.png" width="270" alt="Muse profiles with account tags, quota percentages and an expanded account card"> |
+
+![Gear menu showing AI Hub, Health, Pools, Brain, Company, Notes, Sync, Settings and Update](docs/screenshots/v9/tools.png)
 
 ## Accounts and quotas
 
@@ -42,6 +92,13 @@ Keep your AI accounts in separate browser profiles, compare replies in one conve
 
 </details>
 
+<details>
+<summary>See shared proxy pools, connection tests and time zones</summary>
+
+![Shared proxy pools with relay, manual nodes, speed test and default time zone](docs/screenshots/v9/proxy-pools.png)
+
+</details>
+
 ## AI tools and group chat
 
 | Connection | Examples and use |
@@ -62,6 +119,23 @@ Keep your AI accounts in separate browser profiles, compare replies in one conve
 <summary>See Built-in Brain and model configuration</summary>
 
 ![Built-in Brain model presets, model selection, vision, Desktop Control and MCP Extensions](docs/screenshots/v9/brain.png)
+
+</details>
+
+<details>
+<summary>See group chat examples from the earlier Windows interface</summary>
+
+**Parallel answers** — compare three responses to a newsletter brief.
+
+![Parallel AI group chat with three replies](docs/screenshots/03-group-chat.png)
+
+**Review Flow** — follow a draft through review and final summary.
+
+![Multi-agent writing and review sequence](docs/screenshots/04-review-flow.png)
+
+**A2A Relay** — see a teammate request a follow-up in dark mode.
+
+![An agent hands off a question using an @mention](docs/screenshots/05-relay-dark.png)
 
 </details>
 
@@ -112,6 +186,12 @@ Search titles, note text and tags. Edit alongside the list, pin a note, preview 
 
 ![AI Hub backup page with encrypted account backup, company recovery points and Hub backup controls](docs/screenshots/v9/hub-backups.png)
 
+### Move accounts to another PC
+
+Choose **Sync → QR code / LAN**, select the accounts to share and start a temporary transfer. On the receiving device, use the address or sync string and passcode. If you prefer an offline file, choose **Encrypted backup** instead. Keep passcodes and backup files private.
+
+![Encrypted account sync with LAN sharing, cloud sync and encrypted backup tabs](docs/screenshots/v9/sync.png)
+
 ## Windows updates
 
 **Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.1 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.1/Cosmox-9.0.0.1-x64-Setup.exe) once.
@@ -160,7 +240,7 @@ C96739131AD29F3A80433C9EA3D7572A6F50A88F52C3C1636D63985DEEC9DB02
 
 ---
 
-## Growth
+## Project activity
 
 ![Daily Visitors](https://raw.githubusercontent.com/cosmoxorigin/cosmoxmultiaccountmanager/main/docs/visitors-chart.svg)
 
