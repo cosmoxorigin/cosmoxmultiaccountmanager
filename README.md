@@ -2,18 +2,20 @@
 
 **Manage multiple AI accounts, compare model responses and organize team assignments in one Windows app.** Cosmox keeps separate WebView2 profiles for work and personal sessions. Open ChatGPT, Gemini, Muse or Hark from the sidebar, or add Claude, DeepSeek and other HTTPS sites with a preset.
 
-[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.5-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.5/Cosmox-9.0.0.5-x64-Setup.exe)
+[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.6-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.6/Cosmox-9.0.0.6-x64-Setup.exe)
 [![Latest GitHub release](https://img.shields.io/github/v/release/cosmoxorigin/cosmoxmultiaccountmanager?label=Latest&style=for-the-badge)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/latest)
 
 **Windows 10 / 11 x64** · **7-day trial** · **WebView2 bootstrapper included** · [Check the installer checksum](#windows-updates)
 
 [Supported AI websites](#supported-ai-websites) · [First account](#get-started) · [Quota dashboard](#accounts-and-quotas) · [Group chat](#ai-tools-and-group-chat) · [Company](#company-workspace) · [Automation](#automation-and-monitoring) · [Notes](#global-notebook) · [Backup](#backup-and-recovery)
 
-## [What’s new in v9.0.0.5](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/tag/v9.0.0.5)
+## [What’s new in v9.0.0.6](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/tag/v9.0.0.6)
 
-- Choose when to open an unsigned update after the download is verified.
-- Use the updated sidebar with Gemini and ChatGPT icons in light and dark themes.
-- The 33.20 MiB installer uses the existing WebView2 runtime or downloads it if needed.
+- Find accounts with a clearer filter menu, status counts and keyboard navigation.
+- Open AI Hub, Company Workspace, Settings and update checks from the Windows tray.
+- See color-coded tools, a new Cosmox icon and native announcements while the main window is in the background.
+- Save media with progress and file location feedback. Repeated clicks are ignored while saving.
+- Reduce unnecessary redraws during idle updates and retry delayed connectivity checks.
 
 ## What you can do
 
@@ -31,7 +33,7 @@
 
 ### Built-in sidebar entries
 
-Choose one of these nine entries and select **+ Add**. The links below are the entry addresses configured in Cosmox v9.0.0.5.
+Choose one of these nine entries and select **+ Add**. The links below are the entry addresses configured in Cosmox v9.0.0.6.
 
 | Sidebar entry | Website | Where it opens |
 | --- | --- | --- |
@@ -63,7 +65,7 @@ Use the **+** button in the platform rail to open **Custom isolated sites**. Cho
 
 ## Get started
 
-1. **Install.** [Download the Windows installer](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/latest) and choose the x64 Setup EXE under **Assets**. The v9.0.0.5 installer is unsigned. [Verify its SHA-256](#windows-updates) before opening it.
+1. **Install.** [Download the Windows installer](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/latest) and choose the x64 Setup EXE under **Assets**. The v9.0.0.6 installer is unsigned. [Verify its SHA-256](#windows-updates) before opening it.
 2. **Choose a site.** Select a built-in provider or add a custom site. Click **+ Add** and choose a recognizable name such as *Editorial* or *Research*.
 3. **Sign in.** Leave the proxy and time zone at their defaults unless you need a specific configuration. Choose **Create and open**, then sign in on the provider's page.
 4. **Add a second account.** Repeat the process under the same provider. Use **Ctrl+K** to search accounts or **Ctrl+B** to hide the sidebar.
@@ -201,32 +203,32 @@ Choose **Sync → QR code / LAN**, select the accounts to share and start a temp
 
 ## Windows updates
 
-**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.5 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.5/Cosmox-9.0.0.5-x64-Setup.exe) once.
+**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.6 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.6/Cosmox-9.0.0.6-x64-Setup.exe) once.
 
-Cosmox checks GitHub Releases for the latest Windows installer. In v9.0.0.5, unsigned updates wait for your confirmation after download. Choose **Open verified setup** to start installation or **Show in folder** to locate the file. Windows may show **Unknown Publisher** because this EXE is unsigned. SHA-256 checks file integrity and does not authenticate a Windows publisher.
+Cosmox checks GitHub Releases for the latest Windows installer. In v9.0.0.6, unsigned updates wait for your confirmation after download. Choose **Open verified setup** to start installation or **Show in folder** to locate the file. Windows may show **Unknown Publisher** because this EXE is unsigned. SHA-256 checks file integrity and does not authenticate a Windows publisher.
 
 This release also fixes manager permissions for showing downloads, cancelling transfers and opening account recovery.
 
-| Windows x64 installer | v9.0.0.5 |
+| Windows x64 installer | v9.0.0.6 |
 | --- | --- |
-| File | `Cosmox-9.0.0.5-x64-Setup.exe` |
-| Size | 33.20 MiB · 34,813,304 bytes |
+| File | `Cosmox-9.0.0.6-x64-Setup.exe` |
+| Size | 33.10 MiB · 34,703,438 bytes |
 | Publisher signature | Unsigned |
 | Requirements | Windows 10 or 11 x64, WebView2 runtime (Setup needs internet if the runtime is missing), internet for online providers, sync and updates |
 
 <details>
-<summary>Verify the v9.0.0.5 download with PowerShell</summary>
+<summary>Verify the v9.0.0.6 download with PowerShell</summary>
 
 Run this in the folder containing the downloaded installer.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.5-x64-Setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.6-x64-Setup.exe'
 ```
 
 Expected SHA-256
 
 ```text
-DCF3B3F680DF1D88CA2C0CD47C87504AC2EEBBBAFA0B23288D762C2268612919
+241BF3C611968BBC61A3C944EAF2B3192851DE2C829DB3804E1C92142329C1EA
 ```
 
 </details>
