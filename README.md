@@ -2,21 +2,45 @@
 
 **Manage multiple AI accounts, compare model responses and organize team assignments in one Windows app.** Cosmox keeps separate WebView2 profiles for work and personal sessions. Open ChatGPT, Gemini, Muse or Hark from the sidebar, or add Claude, DeepSeek and other HTTPS sites with a preset.
 
-[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.7-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.7/Cosmox-9.0.0.7-x64-Setup.exe)
+[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.8-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.8/Cosmox-9.0.0.8-x64-Setup.exe)
 [![Latest GitHub release](https://img.shields.io/github/v/release/cosmoxorigin/cosmoxmultiaccountmanager?label=Latest&style=for-the-badge)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/latest)
 
 **Windows 10 / 11 x64** · **7-day trial** · **WebView2 bootstrapper included** · [Check the installer checksum](#windows-updates)
 
 [Supported AI websites](#supported-ai-websites) · [First account](#get-started) · [Quota dashboard](#accounts-and-quotas) · [Group chat](#ai-tools-and-group-chat) · [Company](#company-workspace) · [Automation](#automation-and-monitoring) · [Notes](#global-notebook) · [Backup](#backup-and-recovery)
 
-## [What’s new in v9.0.0.7](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/tag/v9.0.0.7)
+![First launch in Cosmox with the Add Muse account button](docs/screenshots/v908/welcome.png)
 
-- Save media without opening Explorer. A notification shows the saved file path.
-- Keep the account filter inside the sidebar and improve Show Sidebar contrast.
-- Check GitHub at startup and hourly when automatic updates are enabled.
-- Verify the installer SHA-256 and detached RSA signature before the 30-second restart countdown.
-- Choose Restart now, Pause restart or skip the version. Active AI Hub jobs block restart.
-- Back up data before setup and reopen Cosmox after successful installation.
+## First account walkthrough
+
+1. Choose **Muse** on the left and select **+ Add Muse account**. Give the profile a recognizable name and sign in on the provider page.
+2. Add another profile for a different project. Use **Search accounts** to find it by name.
+3. Select **Hide** to give the website more space. Click the account name at the top to switch profiles, or **Web · Active** to inspect the connection.
+
+The new screenshots use sample accounts in a desktop UI preview. Click any image for the full view.
+
+| Account list | Search and switch |
+| --- | --- |
+| ![Muse workspace with named profiles](docs/screenshots/v908/home.png) | ![Searchable profile switcher in compact mode](docs/screenshots/v908/switch.png) |
+| **Connection details** | **Tools menu** |
+| ![Session status and connection checks](docs/screenshots/v908/connection.png) | ![Gear menu for workspace tools](docs/screenshots/v908/menu.png) |
+
+## [What’s new in v9.0.0.8](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/tag/v9.0.0.8)
+
+- Search accounts from the compact toolbar and see which profile is selected.
+- View connection details with the sidebar hidden. This fixes the blank grey overlay.
+- Review your edition, copy your machine ID and confirm before deactivating a license.
+- Use updated dialogs with clearer focus indicators and wrapping actions on smaller windows.
+
+### Settings and licensing
+
+Open the gear menu, then choose **Settings** for zoom, downloads and shortcuts. Choose **About → Manage license** to review your edition or replace a key.
+
+| Desktop settings | Encrypted sync |
+| --- | --- |
+| ![General settings and zoom controls](docs/screenshots/v908/settings.png) | ![Encrypted sync and backup options](docs/screenshots/v908/sync.png) |
+| **About Cosmox** | **License and edition** |
+| ![Version, edition and support links](docs/screenshots/v908/about.png) | ![Demo license details and key entry](docs/screenshots/v908/license.png) |
 
 ## What you can do
 
@@ -34,7 +58,7 @@
 
 ### Built-in sidebar entries
 
-Choose one of these nine entries and select **+ Add**. The links below are the entry addresses configured in Cosmox v9.0.0.7.
+Choose one of these nine entries and select **+ Add**. The links below are the entry addresses configured in Cosmox v9.0.0.8.
 
 | Sidebar entry | Website | Where it opens |
 | --- | --- | --- |
@@ -76,7 +100,7 @@ Use the **+** button in the platform rail to open **Custom isolated sites**. Cho
 | :---: | :---: |
 | <img src="docs/screenshots/v9/profile.png" width="400" alt="Add Muse account with display name, proxy, time zone and tool approval options"> | <img src="docs/screenshots/v9/accounts.png" width="270" alt="Muse profiles with account tags, quota percentages and an expanded account card"> |
 
-![Gear menu showing AI Hub, Health, Pools, Brain, Company, Notes, Sync, Settings and Update](docs/screenshots/v9/tools.png)
+
 
 ## Accounts and quotas
 
@@ -200,34 +224,34 @@ Search titles, note text and tags. Edit alongside the list, pin a note, preview 
 
 Choose **Sync → QR code / LAN**, select the accounts to share and start a temporary transfer. On the receiving device, use the address or sync string and passcode. If you prefer an offline file, choose **Encrypted backup** instead. Keep passcodes and backup files private.
 
-![Encrypted account sync with LAN sharing, cloud sync and encrypted backup tabs](docs/screenshots/v9/sync.png)
+
 
 ## Windows updates
 
-**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.7 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.7/Cosmox-9.0.0.7-x64-Setup.exe) once.
+**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.8 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.8/Cosmox-9.0.0.8-x64-Setup.exe) once.
 
-Install v9.0.0.7 once to enable signed automatic updates for future releases. For manual installation, download the EXE. The updater uses the matching .exe.sig file to verify the installer. Windows may show **Unknown Publisher** because the detached signature is separate from Authenticode.
+Install v9.0.0.8 once to enable signed automatic updates for future releases. For manual installation, download the EXE. The updater uses the matching .exe.sig file to verify the installer. Windows may show **Unknown Publisher** because the detached signature is separate from Authenticode.
 
-| Windows x64 installer | v9.0.0.7 |
+| Windows x64 installer | v9.0.0.8 |
 | --- | --- |
-| File | `Cosmox-9.0.0.7-x64-Setup.exe` |
-| Size | 33.11 MiB · 34,718,665 bytes |
+| File | `Cosmox-9.0.0.8-x64-Setup.exe` |
+| Size | 33.11 MiB · 34,720,988 bytes |
 | Publisher signature | Unsigned |
 | Requirements | Windows 10 or 11 x64, WebView2 runtime (Setup needs internet if the runtime is missing), internet for online providers, sync and updates |
 
 <details>
-<summary>Verify the v9.0.0.7 download with PowerShell</summary>
+<summary>Verify the v9.0.0.8 download with PowerShell</summary>
 
 Run this in the folder containing the downloaded installer.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.7-x64-Setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.8-x64-Setup.exe'
 ```
 
 Expected SHA-256
 
 ```text
-07456DD97B8C815D4EDF1A5ECC3947987CE9C25D15284AD160CF080091FEAF66
+0490ED1D15F3AA8E111E1F07C5AE3F20A1ADD9EA55A6AFD46601BC1818DE3326
 ```
 
 </details>
