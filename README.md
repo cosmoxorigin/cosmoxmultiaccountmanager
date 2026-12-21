@@ -2,7 +2,7 @@
 
 **Manage multiple AI accounts, compare model responses and organize team assignments in one Windows app.** Cosmox keeps separate WebView2 profiles for work and personal sessions. Open ChatGPT, Gemini, Muse or Hark from the sidebar, or add Claude, DeepSeek and other HTTPS sites with a preset.
 
-[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.8-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.8/Cosmox-9.0.0.8-x64-Setup.exe)
+[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.9-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.9/Cosmox-9.0.0.9-x64-Setup.exe)
 [![Latest GitHub release](https://img.shields.io/github/v/release/cosmoxorigin/cosmoxmultiaccountmanager?label=Latest&style=for-the-badge)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/latest)
 
 **Windows 10 / 11 x64** · **7-day trial** · **WebView2 bootstrapper included** · [Check the installer checksum](#windows-updates)
@@ -25,7 +25,19 @@ The new screenshots use sample accounts in a desktop UI preview. Click any image
 | **Connection details** | **Tools menu** |
 | ![Session status and connection checks](docs/screenshots/v908/connection.png) | ![Gear menu for workspace tools](docs/screenshots/v908/menu.png) |
 
-## [What’s new in v9.0.0.8](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/tag/v9.0.0.8)
+## [What’s new in v9.0.0.9](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/tag/v9.0.0.9)
+
+### Find signed-out group members
+
+Open **Groups** and edit a group. The editor lists each signed-out member by provider and account name. Expand **Unavailable accounts** to check other profiles with expired sessions, unconfirmed sign-ins or page errors.
+
+To keep a member, sign back in from the account sidebar and reopen the editor. To continue without them, choose **Remove from group** and **Save**. This keeps the account in Cosmox. At least one member must remain.
+
+![Group editor with two signed-out Muse profiles, Research and Review, and separate removal buttons](docs/screenshots/v909/group-status.png)
+
+This release also fixes a Groups display error when a CLI agent has arguments stored as text.
+
+### Compact toolbar and dialogs
 
 - Search accounts from the compact toolbar and see which profile is selected.
 - View connection details with the sidebar hidden. This fixes the blank grey overlay.
@@ -58,7 +70,7 @@ Open the gear menu, then choose **Settings** for zoom, downloads and shortcuts. 
 
 ### Built-in sidebar entries
 
-Choose one of these nine entries and select **+ Add**. The links below are the entry addresses configured in Cosmox v9.0.0.8.
+Choose one of these nine entries and select **+ Add**. The links below are the entry addresses configured in Cosmox v9.0.0.9.
 
 | Sidebar entry | Website | Where it opens |
 | --- | --- | --- |
@@ -228,30 +240,30 @@ Choose **Sync → QR code / LAN**, select the accounts to share and start a temp
 
 ## Windows updates
 
-**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.8 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.8/Cosmox-9.0.0.8-x64-Setup.exe) once.
+**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.9 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.9/Cosmox-9.0.0.9-x64-Setup.exe) once.
 
-Install v9.0.0.8 once to enable signed automatic updates for future releases. For manual installation, download the EXE. The updater uses the matching .exe.sig file to verify the installer. Windows may show **Unknown Publisher** because the detached signature is separate from Authenticode.
+Install v9.0.0.9 once to enable signed automatic updates for future releases. For manual installation, download the EXE. The updater uses the matching .exe.sig file to verify the installer. Windows may show **Unknown Publisher** because the detached signature is separate from Authenticode.
 
-| Windows x64 installer | v9.0.0.8 |
+| Windows x64 installer | v9.0.0.9 |
 | --- | --- |
-| File | `Cosmox-9.0.0.8-x64-Setup.exe` |
-| Size | 33.11 MiB · 34,720,988 bytes |
+| File | `Cosmox-9.0.0.9-x64-Setup.exe` |
+| Size | 33.11 MiB · 34,721,118 bytes |
 | Publisher signature | Unsigned |
 | Requirements | Windows 10 or 11 x64, WebView2 runtime (Setup needs internet if the runtime is missing), internet for online providers, sync and updates |
 
 <details>
-<summary>Verify the v9.0.0.8 download with PowerShell</summary>
+<summary>Verify the v9.0.0.9 download with PowerShell</summary>
 
 Run this in the folder containing the downloaded installer.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.8-x64-Setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.9-x64-Setup.exe'
 ```
 
 Expected SHA-256
 
 ```text
-0490ED1D15F3AA8E111E1F07C5AE3F20A1ADD9EA55A6AFD46601BC1818DE3326
+9F2620A34C2A4BB9146BF10944C99EC2B2FE397E8ACC6C92E13D065D9B6A4209
 ```
 
 </details>
