@@ -2,7 +2,7 @@
 
 **Manage multiple AI accounts, compare model responses and organize team assignments in one Windows app.** Cosmox keeps separate WebView2 profiles for work and personal sessions. Open ChatGPT, Gemini, Muse or Hark from the sidebar, or add Claude, DeepSeek and other HTTPS sites with a preset.
 
-[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.11-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.11/Cosmox-9.0.0.11-x64-Setup.exe)
+[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.14-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.14/Cosmox-9.0.0.14-x64-Setup.exe)
 [![Latest GitHub release](https://img.shields.io/github/v/release/cosmoxorigin/cosmoxmultiaccountmanager?label=Latest&style=for-the-badge)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/latest)
 
 **Windows 10 / 11 x64** · **7-day trial** · **WebView2 bootstrapper included** · [Check the installer checksum](#windows-updates)
@@ -25,18 +25,16 @@ The new screenshots use sample accounts in a desktop UI preview. Click any image
 | **Connection details** | **Tools menu** |
 | ![Session status and connection checks](docs/screenshots/v908/connection.png) | ![Gear menu for workspace tools](docs/screenshots/v908/menu.png) |
 
-## [What’s new in v9.0.0.11](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/tag/v9.0.0.11)
+## [What’s new in v9.0.0.14](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/tag/v9.0.0.14)
 
-### Muse profile photos and account reports
+### Encrypted Google Drive backups
 
-- **Company Workspace → AI Workload** shows the same saved profile photo as the Muse sidebar. If the photo is missing or cannot load, the card shows **AI**.
-- **Company Workspace → Reports** gives a single account the full row. Long email addresses wrap inside the card. The **Hub jobs** badge moves to the next line when space is tight.
+- Save an encrypted backup to Google Drive or keep a local .maam file. Check the connected Google account before uploading.
+- Open Restore to fetch recent backups during an active session. Expand older backups to choose another copy.
+- Load for restore shows the selected file and focuses the password field. Preview the contents before confirming import.
+- The app now shows progress and errors, lets you cancel sign-in and blocks repeat uploads of the same export.
 
-### Company Workspace navigation
-
-Use the arrow at the top of the sidebar to expand or collapse it. The toggle and navigation icons stay visible in narrow windows. The company selector now lines up with **Edit company** and **+ Company**.
-
-The layout was tested in light and dark mode at 760 px and 1366 px.
+[Backup and restore instructions](#backup-and-recovery)
 
 ## Group chat
 
@@ -83,7 +81,7 @@ Open the gear menu, then choose **Settings** for zoom, downloads and shortcuts. 
 
 ### Built-in sidebar entries
 
-Choose one of these nine entries and select **+ Add**. The links below are the entry addresses configured in Cosmox v9.0.0.11.
+Choose one of these nine entries and select **+ Add**. The links below are the entry addresses configured in Cosmox v9.0.0.14.
 
 | Sidebar entry | Website | Where it opens |
 | --- | --- | --- |
@@ -237,6 +235,18 @@ Search titles, note text and tags. Edit alongside the list, pin a note, preview 
 
 ## Backup and recovery
 
+### Google Drive
+
+1. Open **Encrypted sync → Encrypted backup → Back up**. Select the accounts and any Company workspaces you want to include.
+2. Connect Google Drive and check the account shown. Enter a backup password, select **Back up to Drive** and wait for verification. Keep the password separately.
+3. To restore on another PC, open **Restore** and connect the same Google account. Choose **Load for restore**, enter the original password and select **Preview backup**. Review the selection before **Confirm import**.
+
+Backups live in private app storage and do not appear in My Drive. The app lists up to five recent files, with the newest shown first. Reconnect if your session expires. A new export can create a separate backup.
+
+Backups may include sign-in cookies. Protect the file and password. Some sessions require a fresh sign-in. [Google Drive privacy notice](https://cosmoxmultiaccountmanager.cosmoxorigin.com/drive-privacy.html)
+
+### Other backup options
+
 | Data | Backup and restore |
 | --- | --- |
 | Accounts | In **Sync**, create a password-protected `.maam` backup. Select all accounts and include Company if needed. Keep the password separately. LAN sharing and WebDAV sync are also available. |
@@ -253,30 +263,30 @@ Choose **Sync → QR code / LAN**, select the accounts to share and start a temp
 
 ## Windows updates
 
-**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.11 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.11/Cosmox-9.0.0.11-x64-Setup.exe) once.
+**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.14 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.14/Cosmox-9.0.0.14-x64-Setup.exe) once.
 
-Install v9.0.0.11 once to enable signed automatic updates for future releases. For manual installation, download the EXE. The updater uses the matching .exe.sig file to verify the installer. Windows may show **Unknown Publisher** because the detached signature is separate from Authenticode.
+Install v9.0.0.14 once to enable signed automatic updates for future releases. For manual installation, download the EXE. The updater uses the matching .exe.sig file to verify the installer. Windows may show **Unknown Publisher** because the detached signature is separate from Authenticode.
 
-| Windows x64 installer | v9.0.0.11 |
+| Windows x64 installer | v9.0.0.14 |
 | --- | --- |
-| File | `Cosmox-9.0.0.11-x64-Setup.exe` |
-| Size | 33.11 MiB · 34,721,108 bytes |
+| File | `Cosmox-9.0.0.14-x64-Setup.exe` |
+| Size | 33.15 MiB · 34,762,061 bytes |
 | Publisher signature | Unsigned |
 | Requirements | Windows 10 or 11 x64, WebView2 runtime (Setup needs internet if the runtime is missing), internet for online providers, sync and updates |
 
 <details>
-<summary>Verify the v9.0.0.11 download with PowerShell</summary>
+<summary>Verify the v9.0.0.14 download with PowerShell</summary>
 
 Run this in the folder containing the downloaded installer.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.11-x64-Setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.14-x64-Setup.exe'
 ```
 
 Expected SHA-256
 
 ```text
-00BBEB45765F768E32D785EE2B1B5E256A34F64325C8E2BBEA95DD71CB879110
+2487E401DADC2C9A3D36EFEE636A0F31EB77167978CBB41597189E4435B032B7
 ```
 
 </details>
