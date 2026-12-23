@@ -2,7 +2,7 @@
 
 **Manage multiple AI accounts, compare model responses and organize team assignments in one Windows app.** Cosmox keeps separate WebView2 profiles for work and personal sessions. Open ChatGPT, Gemini, Muse or Hark from the sidebar, or add Claude, DeepSeek and other HTTPS sites with a preset.
 
-[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.15-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.15/Cosmox-9.0.0.15-x64-Setup.exe)
+[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.16-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.16/Cosmox-9.0.0.16-x64-Setup.exe)
 [![Latest GitHub release](https://img.shields.io/github/v/release/cosmoxorigin/cosmoxmultiaccountmanager?label=Latest&style=for-the-badge)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/latest)
 
 **Windows 10 / 11 x64** · **7-day trial** · **WebView2 bootstrapper included** · [Check the installer checksum](#windows-updates)
@@ -25,14 +25,18 @@ The new screenshots use sample accounts in a desktop UI preview. Click any image
 | **Connection details** | **Tools menu** |
 | ![Session status and connection checks](docs/screenshots/v908/connection.png) | ![Gear menu for workspace tools](docs/screenshots/v908/menu.png) |
 
-## [What’s new in v9.0.0.15](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/tag/v9.0.0.15)
+## [What’s new in v9.0.0.16](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/tag/v9.0.0.16)
 
-### Automatic Windows updates
+### Fingerprint profiles and account recovery
 
-- Switching windows during a verified update no longer cancels the restart countdown. Save your work before the 30 seconds expire, or choose **Pause restart**.
-- Choose which sites appear in the sidebar and pick icons for custom sites.
-- Review device details and permissions in **Device & privacy**. Account recovery now requires Windows Hello verification before scheduling a restore.
-- Updated the recovery, update and encrypted sync dialogs.
+- Manage fingerprint settings per account. Turning off the profile or blocking location clears saved manual coordinates. IP-based location stays blocked if the lookup or WebView override fails.
+- Restoring a new account starts with location blocked. Existing accounts keep their local location permissions. A fingerprint or timezone change refreshes the active account view even when no cookies are imported.
+- The app saves account changes before applying them and warns if it cannot save session details afterward.
+
+> [!WARNING]
+> **Choose one local backup per restore.** Switching files can leave the previous preview active. To change files or recover from a read error, close the sync dialog and reopen it. Select one file, wait for it to load and check the preview before confirming. Use files up to 64 MiB.
+
+If an automatic download times out, open **Check for updates** and retry manually. After restarting the app, reconnect the same Google account to see your Drive backups.
 
 [Backup and restore instructions](#backup-and-recovery)
 
@@ -81,7 +85,7 @@ Open the gear menu, then choose **Settings** for zoom, downloads and shortcuts. 
 
 ### Built-in sidebar entries
 
-Choose one of these nine entries and select **+ Add**. The links below are the entry addresses configured in Cosmox v9.0.0.15.
+Choose one of these nine entries and select **+ Add**. The links below are the entry addresses configured in Cosmox v9.0.0.16.
 
 | Sidebar entry | Website | Where it opens |
 | --- | --- | --- |
@@ -263,30 +267,30 @@ Choose **Sync → QR code / LAN**, select the accounts to share and start a temp
 
 ## Windows updates
 
-**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.15 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.15/Cosmox-9.0.0.15-x64-Setup.exe) once.
+**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.16 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.16/Cosmox-9.0.0.16-x64-Setup.exe) once.
 
 Open **Check for updates** and turn on **Automatic updates**. While the app is running, it checks hourly and downloads eligible signed updates. From v9.0.0.15 onward, the app can restart in the background after a 30-second countdown. Choose **Pause restart** to finish your work, then select **Restart now**. Setup runs for the current Windows user. For manual installation, download the EXE. The updater uses the matching .exe.sig file to verify the installer. Windows may show **Unknown Publisher** because the detached signature is separate from Authenticode.
 
-| Windows x64 installer | v9.0.0.15 |
+| Windows x64 installer | v9.0.0.16 |
 | --- | --- |
-| File | `Cosmox-9.0.0.15-x64-Setup.exe` |
-| Size | 33.19 MiB · 34,805,515 bytes |
+| File | `Cosmox-9.0.0.16-x64-Setup.exe` |
+| Size | 33.28 MiB · 34,894,310 bytes |
 | Publisher signature | Unsigned |
 | Requirements | Windows 10 or 11 x64, WebView2 runtime (Setup needs internet if the runtime is missing), internet for online providers, sync and updates |
 
 <details>
-<summary>Verify the v9.0.0.15 download with PowerShell</summary>
+<summary>Verify the v9.0.0.16 download with PowerShell</summary>
 
 Run this in the folder containing the downloaded installer.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.15-x64-Setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.16-x64-Setup.exe'
 ```
 
 Expected SHA-256
 
 ```text
-164985C0BC86B3195455C7DAB71E4EDBDE9DA77053DA8F3C9CEAA95BE49A2E2B
+7F88AA8B56680FE1ED1271F1D4FC82DD24F430245F03D2834F5C89FBFBAC85C7
 ```
 
 </details>
