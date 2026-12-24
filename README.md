@@ -2,7 +2,7 @@
 
 **Manage multiple AI accounts, compare model responses and organize team assignments in one Windows app.** Cosmox keeps separate WebView2 profiles for work and personal sessions. Open ChatGPT, Gemini, Muse or Hark from the sidebar, or add Claude, DeepSeek and other HTTPS sites with a preset.
 
-[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.20-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.20/Cosmox-9.0.0.20-x64-Setup.exe)
+[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.23-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.23/Cosmox-9.0.0.23-x64-Setup.exe)
 [![Latest GitHub release](https://img.shields.io/github/v/release/cosmoxorigin/cosmoxmultiaccountmanager?label=Latest&style=for-the-badge)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/latest)
 
 **Windows 10 / 11 x64** · **7-day trial** · **WebView2 bootstrapper included** · [Check the installer checksum](#windows-updates)
@@ -25,21 +25,25 @@ The new screenshots use sample accounts in a desktop UI preview. Click any image
 | **Connection details** | **Tools menu** |
 | ![Session status and connection checks](docs/screenshots/v908/connection.png) | ![Gear menu for workspace tools](docs/screenshots/v908/menu.png) |
 
-## [What’s new in v9.0.0.20](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/tag/v9.0.0.20)
+## [What’s new in v9.0.0.23](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/tag/v9.0.0.23)
 
-**Muse background approvals.** The Instagram prompt “Allow Muse to post this to Instagram?” now passes the offline test that failed in v9.0.0.19. All 70 hidden-window cases passed, including checks for requests that should stay pending.
+**Muse approvals are now in one list.** Open an existing Muse profile on Windows and go to **Account settings → Account → Tool approvals**. Choose one mode and select **Save**. The summary shows your saved setting while you try another option.
 
-**Check a scheduled post.** Keep Cosmox Multi Account Manager running and the account signed in. Open **Account settings → Account → Approval history** to check the decision, then confirm publication on the destination platform. Live posting was not tested.
-
-**Browser sign-in.** On Windows, **Open account in browser** opens the selected account’s separate browser profile. Use it to finish signing in when the session needs attention.
+| Mode | What Muse can do automatically |
+| --- | --- |
+| Default | Follow the global setting shown in the editor. |
+| Ask me | Wait for your review on new requests. |
+| Standard | Read and search when the request is recognized. |
+| Smart Allow All | Also download files and publish individual posts. |
+| Auto Publish | Also approve recognized publishing and scheduling permissions. Combined edit and delete permissions still need review. |
+| Full Social Access | Also approve combined permissions that let Muse **edit drafts and delete posts**. Switching to this mode requires confirmation. |
+| Custom | Use the routine actions you select. |
 
 ### Background publishing in Muse
 
-Open an existing Muse profile in **Account settings → Account → Social publishing · Background approvals**. Choose a mode and select **Save**. Keep the desktop app running, including in the tray. Signed-in profiles can receive background checks without opening the account, including in lightweight chat.
+Keep Cosmox Multi Account Manager running or minimized to the tray and keep the account signed in. Auto Publish and Full Social Access work in the background even when global automation is off. Choose **Ask me** and save to stop new automatic approvals. Revoke existing permissions in Muse.
 
-- **Auto-publish and schedule** approves recognized publishing requests. Combined requests that include editing or deletion still require review.
-- **Auto-publish with edit and delete access** also approves recognized combined permissions. **Muse can then delete posts and edit drafts across connected channels.** Choose this only if you want that access.
-- Both options include Smart Allow All and apply to the selected profile even when global automation is off. Choose **Ask me** to stop future approvals. Revoke existing grants in Muse.
+**Approval history** groups repeated failures, shows the next scheduled check when available and reports when background checks resume. Before retrying a rejected decision, the app checks the current account permissions again.
 
 The app recognizes supported request formats for Facebook Pages, Threads, Instagram, LinkedIn, X, TikTok, YouTube, Pinterest, Bluesky, Mastodon and Reddit. Approval does not guarantee that the platform publishes a post. Check **Approval history** and the destination platform for the outcome.
 
@@ -109,7 +113,7 @@ Open the gear menu, then choose **Settings** for zoom, downloads and shortcuts. 
 
 ### Built-in sidebar entries
 
-Choose one of these nine entries and select **+ Add**. The links below are the entry addresses configured in Cosmox v9.0.0.20.
+Choose one of these nine entries and select **+ Add**. The links below are the entry addresses configured in Cosmox v9.0.0.23.
 
 | Sidebar entry | Website | Where it opens |
 | --- | --- | --- |
@@ -291,30 +295,30 @@ Choose **Sync → QR code / LAN**, select the accounts to share and start a temp
 
 ## Windows updates
 
-**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.20 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.20/Cosmox-9.0.0.20-x64-Setup.exe) once.
+**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.23 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.23/Cosmox-9.0.0.23-x64-Setup.exe) once.
 
 Open **Check for updates** and turn on **Automatic updates**. While the app is running, it checks hourly and downloads eligible signed updates. From v9.0.0.15 onward, the app can restart in the background after a 30-second countdown. Choose **Pause restart** to finish your work, then select **Restart now**. Setup runs for the current Windows user. For manual installation, download the EXE. The updater uses the matching .exe.sig file to verify the installer. Windows may show **Unknown Publisher** because the detached signature is separate from Authenticode.
 
-| Windows x64 installer | v9.0.0.20 |
+| Windows x64 installer | v9.0.0.23 |
 | --- | --- |
-| File | `Cosmox-9.0.0.20-x64-Setup.exe` |
-| Size | 33.35 MiB · 34,966,904 bytes |
+| File | `Cosmox-9.0.0.23-x64-Setup.exe` |
+| Size | 33.35 MiB · 34,974,854 bytes |
 | Publisher signature | Unsigned |
 | Requirements | Windows 10 or 11 x64, WebView2 runtime (Setup needs internet if the runtime is missing), internet for online providers, sync and updates |
 
 <details>
-<summary>Verify the v9.0.0.20 download with PowerShell</summary>
+<summary>Verify the v9.0.0.23 download with PowerShell</summary>
 
 Run this in the folder containing the downloaded installer.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.20-x64-Setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.23-x64-Setup.exe'
 ```
 
 Expected SHA-256
 
 ```text
-C6941329344F084889E781E1B76789B5BE1437BF1611E5653BE4D663D06994B9
+B67EDBDA6C997C82FAE28B3EB86AB32CB0DB552B4A2758E278F9434C6782DBD7
 ```
 
 </details>
