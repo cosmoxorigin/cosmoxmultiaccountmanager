@@ -2,7 +2,7 @@
 
 **Manage multiple AI accounts, compare model responses and organize team assignments in one Windows app.** Cosmox keeps separate WebView2 profiles for work and personal sessions. Open ChatGPT, Gemini, Muse or Hark from the sidebar, or add Claude, DeepSeek and other HTTPS sites with a preset.
 
-[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.25-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.25/Cosmox-9.0.0.25-x64-Setup.exe)
+[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.26-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.26/Cosmox-9.0.0.26-x64-Setup.exe)
 [![Latest GitHub release](https://img.shields.io/github/v/release/cosmoxorigin/cosmoxmultiaccountmanager?label=Latest&style=for-the-badge)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/latest)
 
 **Windows 10 / 11 x64** · **7-day trial** · **WebView2 bootstrapper included** · [Check the installer checksum](#windows-updates)
@@ -25,7 +25,13 @@ The new screenshots use sample accounts in a desktop UI preview. Click any image
 | **Connection details** | **Tools menu** |
 | ![Session status and connection checks](docs/screenshots/v908/connection.png) | ![Gear menu for workspace tools](docs/screenshots/v908/menu.png) |
 
-## [What’s new in v9.0.0.25](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/tag/v9.0.0.25)
+## [What’s new in v9.0.0.26](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/tag/v9.0.0.26)
+
+- **Hybrid Muse approvals** — **Standard**, **Custom**, and **Auto Publish** stay strict. **Full Social Access** accepts normal organic post captions (including `also`, `then`, `ad`, `ads`, `edit`, `send`, `https:`, `|`, `;`, `comment`, `reply`), expanded social scopes, common social verbs (`create`, `edit`, `update`, `draft`, `save`, `delete`, `share`, `upload`), and `permission`/`upload` metadata hints. Paid ads/spend, billing, credentials, auth, and account/page deletion remain hard-blocked across both Protocol and WebView checks.
+- **Exact poll diagnostics** — WebSocket handshake HTTP status codes (`429`, `503`, `403`, etc.) are extracted instead of collapsing into generic `HTTP error`, and `Protocol · review` rows show redacted hold reasons (`Held: ...`) in **Approval history**.
+- **Full verb+object safety checks** — Account and page deletion checks now evaluate the full action phrase in both Protocol and WebView paths.
+
+### Previous changes in v9.0.0.25
 
 - **Muse approvals** — A null placeholder no longer hides a pending list elsewhere in the response. Requests with invalid or conflicting status fields are skipped.
 - **Approval history** — The panel stays open and keeps your scroll position when a background check recovers.
@@ -120,7 +126,7 @@ Open the gear menu, then choose **Settings** for zoom, downloads and shortcuts. 
 
 ### Built-in sidebar entries
 
-Choose one of these nine entries and select **+ Add**. The links below are the entry addresses configured in Cosmox v9.0.0.25.
+Choose one of these nine entries and select **+ Add**. The links below are the entry addresses configured in Cosmox v9.0.0.26.
 
 | Sidebar entry | Website | Where it opens |
 | --- | --- | --- |
@@ -302,30 +308,30 @@ Choose **Sync → QR code / LAN**, select the accounts to share and start a temp
 
 ## Windows updates
 
-**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.25 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.25/Cosmox-9.0.0.25-x64-Setup.exe) once.
+**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.26 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.26/Cosmox-9.0.0.26-x64-Setup.exe) once.
 
 Open **Check for updates** and turn on **Automatic updates**. While the app is running, it checks hourly and downloads eligible signed updates. From v9.0.0.15 onward, the app can restart in the background after a 30-second countdown. Choose **Pause restart** to finish your work, then select **Restart now**. Setup runs for the current Windows user. For manual installation, download the EXE. The updater uses the matching .exe.sig file to verify the installer. Windows may show **Unknown Publisher** because the detached signature is separate from Authenticode.
 
-| Windows x64 installer | v9.0.0.25 |
+| Windows x64 installer | v9.0.0.26 |
 | --- | --- |
-| File | `Cosmox-9.0.0.25-x64-Setup.exe` |
-| Size | 33.36 MiB · 34,980,957 bytes |
+| File | `Cosmox-9.0.0.26-x64-Setup.exe` |
+| Size | 33.36 MiB · 34,984,216 bytes |
 | Publisher signature | Unsigned |
 | Requirements | Windows 10 or 11 x64, WebView2 runtime (Setup needs internet if the runtime is missing), internet for online providers, sync and updates |
 
 <details>
-<summary>Verify the v9.0.0.25 download with PowerShell</summary>
+<summary>Verify the v9.0.0.26 download with PowerShell</summary>
 
 Run this in the folder containing the downloaded installer.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.25-x64-Setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.26-x64-Setup.exe'
 ```
 
 Expected SHA-256
 
 ```text
-CA7B3B1C6493DD24CDA07ABE7928912065810CECB71072195B1B0EA74E4CB4EA
+C29833453334CC8C858C3FD7DE684AAC87FC1AB077F7E45E3783DF1D548B03F7
 ```
 
 </details>
