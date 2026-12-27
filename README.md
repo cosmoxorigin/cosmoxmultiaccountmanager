@@ -2,7 +2,7 @@
 
 **Manage multiple AI accounts, compare model responses and organize team assignments in one Windows app.** Cosmox keeps separate WebView2 profiles for work and personal sessions. Open ChatGPT, Gemini, Muse or Hark from the sidebar, or add Claude, DeepSeek and other HTTPS sites with a preset.
 
-[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.33-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.33/Cosmox-9.0.0.33-x64-Setup.exe)
+[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.34-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.34/Cosmox-9.0.0.34-x64-Setup.exe)
 [![Latest GitHub release](https://img.shields.io/github/v/release/cosmoxorigin/cosmoxmultiaccountmanager?label=Latest&style=for-the-badge)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/latest)
 
 **Windows 10 / 11 x64** · **7-day trial** · **WebView2 bootstrapper included** · [Check the installer checksum](#windows-updates)
@@ -29,7 +29,13 @@ The new screenshots use sample accounts in a desktop UI preview. Click any image
 | **Connection details** | **Tools menu** |
 | ![Session status and connection checks](docs/screenshots/v908/connection.png) | ![Gear menu for workspace tools](docs/screenshots/v908/menu.png) |
 
-## [What’s new in v9.0.0.33](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/tag/v9.0.0.33)
+## [What’s new in v9.0.0.34](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/tag/v9.0.0.34)
+
+- **WebView2 CDP timeout fix** — Upgraded Windows WebView2 CDP API calls to a 2-attempt `6s + 9s` retry to eliminate false startup/switch timeout warnings.
+- **Muse connector OAuth & login fixes** — Added `threads.net` / `threads.com` allowed hosts, kept GitHub & Microsoft OAuth in-app for Muse, unwrapped `l.meta.ai` link shims to external Google OAuth, preserved `window.opener` with a 10-minute same-tab OAuth grace window, and preserved active signed-in Muse pages across Google 2SV.
+- **Windows popup profile, locale & geo parity** — OAuth popups inherit parent timezone and CDP configuration (`ResolvedPopupEnv`), external Chrome auth passes `--lang=`, CDP `userAgentMetadata` is populated consistently, and proxy geo lookup adds an `ipwho.is` fallback.
+
+### Previous changes in v9.0.0.33
 
 - **Redesigned sidebar & no-jump selection** — Active account stays in place on click; policy/status badges sit cleanly below the account name; single-row status strip and color-coded quota pills.
 - **WebView2 speed, theme & memory upgrades** — Dark/light native background color and `PreferredColorScheme` eliminate white flashes; hidden warm WebViews trim RAM (`SetMemoryUsageTargetLevel(LOW)`) while keeping background approvals active; coalesced resize layout, status-bar/swipe-nav hardening, and 8s stalled **Retry** auto-reveal.
@@ -328,30 +334,30 @@ Choose **Sync → QR code / LAN**, select the accounts to share and start a temp
 
 ## Windows updates
 
-**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.33 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.33/Cosmox-9.0.0.33-x64-Setup.exe) once.
+**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.34 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.34/Cosmox-9.0.0.34-x64-Setup.exe) once.
 
 Open **Check for updates** and turn on **Automatic updates**. While the app is running, it checks hourly and downloads eligible signed updates. From v9.0.0.15 onward, the app can restart in the background after a 30-second countdown. Choose **Pause restart** to finish your work, then select **Restart now**. Setup runs for the current Windows user. For manual installation, download the EXE. The updater verifies both SHA-256 and the matching `.exe.sig` RSA-3072 signature before running `/S /UPDATE /R` silently in-app. Manual browser downloads may still show **Unknown Publisher** because the installer lacks Authenticode.
 
-| Windows x64 installer | v9.0.0.33 |
+| Windows x64 installer | v9.0.0.34 |
 | --- | --- |
-| File | `Cosmox-9.0.0.33-x64-Setup.exe` |
-| Size | 33.42 MiB · 35,042,520 bytes |
+| File | `Cosmox-9.0.0.34-x64-Setup.exe` |
+| Size | 33.43 MiB · 35,057,926 bytes |
 | Publisher signature | Unsigned |
 | Requirements | Windows 10 or 11 x64, WebView2 runtime (Setup needs internet if the runtime is missing), internet for online providers, sync and updates |
 
 <details>
-<summary>Verify the v9.0.0.33 download with PowerShell</summary>
+<summary>Verify the v9.0.0.34 download with PowerShell</summary>
 
 Run this in the folder containing the downloaded installer.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.33-x64-Setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.34-x64-Setup.exe'
 ```
 
 Expected SHA-256
 
 ```text
-04F0616F54C256FA979704CBEBB550150FB999F908597694BBEF2E48CBF792C0
+FB461464A73D6C32E5BC573F7F6726D64199831101DC6C6F3F4F70CBD2B82E70
 ```
 
 </details>
@@ -385,7 +391,7 @@ Yes. Each profile runs in its own isolated WebView2 partition with optional per-
 Only explicit **Full Social Access** profiles approve supported organic social publishing cards (`facebook_cli`, `threads`, `instagram`, `pinterest`). Paid ads/spend, billing, credentials, auth, emails/DMs, comments, and page/account deletion remain blocked.
 
 **How do I verify the Windows installer?**
-Run `Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.33-x64-Setup.exe'` in PowerShell and confirm it matches `04F0616F54C256FA979704CBEBB550150FB999F908597694BBEF2E48CBF792C0`.
+Run `Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.34-x64-Setup.exe'` in PowerShell and confirm it matches `FB461464A73D6C32E5BC573F7F6726D64199831101DC6C6F3F4F70CBD2B82E70`.
 
 **Keywords:** multi account AI manager Windows, multiple ChatGPT accounts app, multiple Muse accounts Windows, isolated WebView2 browser profiles, AI quota tracker Windows, multi-agent group chat desktop app, per-account proxy manager, encrypted AI account backup.
 
