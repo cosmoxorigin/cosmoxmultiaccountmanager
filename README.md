@@ -1,9 +1,9 @@
-﻿# Cosmox Multi Account Manager for Windows
+# Cosmox Multi Account Manager for Windows and Android
 
 **Manage multiple AI accounts, compare model responses and organize team assignments in one Windows app.** Cosmox keeps separate WebView2 profiles for work and personal sessions. Open ChatGPT, Gemini, Muse or Hark from the sidebar, or add Claude, DeepSeek and other HTTPS sites with a preset.
 
-[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.39-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.39/Cosmox-9.0.0.39-x64-Setup.exe)
-[![Download Android ARM64](https://img.shields.io/badge/Download_Android_APK-v9.0.0.39-059669?style=for-the-badge&logo=android)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.39/Cosmox-9.0.0.39-arm64.apk)
+[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.40-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.40/Cosmox-9.0.0.40-x64-Setup.exe)
+[![Download Android ARM64](https://img.shields.io/badge/Download_Android_APK-v9.0.0.40-059669?style=for-the-badge&logo=android)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.40/Cosmox-9.0.0.40-arm64.apk)
 [![Latest GitHub release](https://img.shields.io/github/v/release/cosmoxorigin/cosmoxmultiaccountmanager?label=Latest&style=for-the-badge)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/latest)
 
 **Windows 10 / 11 x64** · **7-day trial** · **WebView2 bootstrapper included** · [Check the installer checksum](#windows-updates)
@@ -38,7 +38,20 @@ The new screenshots use sample accounts in a desktop UI preview. Click any image
 | **Accounts (Light)** | **Accounts (Dark)** |
 | <img src="docs/screenshots/v9039/mobile-accounts-light.png" width="250" alt="Cosmox Android Accounts tab in Light mode with grouped provider cards, squircle avatars and Light badge"> | <img src="docs/screenshots/v9039/mobile-accounts-dark.png" width="250" alt="Cosmox Android Accounts tab in Dark mode with grouped provider cards, squircle avatars and Light badge"> |
 
-## [What’s new in v9.0.0.39](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/tag/v9.0.0.39)
+## [What’s new in v9.0.0.40](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/tag/v9.0.0.40)
+
+### Backup and restore
+- Restored organization groups survive replayed deletion records from before the restore. Newer deletions still apply when deletion sync is enabled.
+- Skipping an account also excludes shared chats and organization groups involving that account. Partial restores preserve local account order.
+- Sync checks the 200-group limit after processing deletions. A replacement can fit without displacing another group.
+
+### Muse approvals
+- New Muse accounts imported on desktop start in **Ask me**. Review tool access in Account settings before enabling background publishing. Existing accounts keep their local approval settings.
+
+### Android
+- Larger touch targets for account status filters. The restore preview explains which shared records are excluded and how Muse approvals work.
+
+### Previous changes in v9.0.0.39
 
 - **Mobile Home & Accounts UI redesign (Android)** — Separated `18px` rounded account cards, squircle avatars, crisp active left indicators, dark/light-tuned `Light` & mode pill badges, compact section reorder arrows & `+` controls, unified pill tags, single top-right `+` quick menu (removed duplicate bottom FAB), and direct **Sidebar & visible sites** link inside **App Settings**.
 - **Security & reliability audit fixes (Windows + Android + Rust)** — Expanded Windows DPAPI credential protection to cover sync passphrases, bridge/MCP tokens, and bot secrets; enforced `0o600` file permissions on Unix/Android; auto-backed up corrupt `accounts.json`; eliminated `google_drive.rs` lock poisoning; added `AbortOnDrop` OAuth listener cleanup; preserved existing Drive/sync sessions and passphrases on cancel or failed verify; enforced `schema_version` on relay decrypt; and tightened `download_and_install_update` origin guard.
@@ -367,39 +380,39 @@ Choose **Sync → QR code / LAN**, select the accounts to share and start a temp
 
 ## Windows updates
 
-**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.39 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.39/Cosmox-9.0.0.39-x64-Setup.exe) once.
+**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.40 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.40/Cosmox-9.0.0.40-x64-Setup.exe) once.
 
 Open **Check for updates** and turn on **Automatic updates**. While the app is running, it checks hourly and downloads eligible signed updates. From v9.0.0.15 onward, the app can restart in the background after a 30-second countdown. Choose **Pause restart** to finish your work, then select **Restart now**. Setup runs for the current Windows user. For manual installation, download the EXE. The updater verifies both SHA-256 and the matching `.exe.sig` RSA-3072 signature before running `/S /UPDATE /R` silently in-app. Manual browser downloads may still show **Unknown Publisher** because the installer lacks Authenticode.
 
-| Windows x64 installer | v9.0.0.39 |
+| Windows x64 installer | v9.0.0.40 |
 | --- | --- |
-| File | `Cosmox-9.0.0.39-x64-Setup.exe` |
-| Size | 33.63 MiB · 35,259,344 bytes |
+| File | `Cosmox-9.0.0.40-x64-Setup.exe` |
+| Size | 33.68 MiB · 35,319,151 bytes |
 | Publisher signature | Unsigned |
 | Requirements | Windows 10 or 11 x64, WebView2 runtime (Setup needs internet if the runtime is missing), internet for online providers, sync and updates |
 
 <details>
-<summary>Verify the v9.0.0.39 download with PowerShell</summary>
+<summary>Verify the v9.0.0.40 download with PowerShell</summary>
 
 Run this in the folder containing the downloaded installer.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.39-x64-Setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.40-x64-Setup.exe'
 ```
 
 Expected SHA-256
 
 ```text
-B38BB858D0A8ECE693A6479572741BFBC0EA5E73ED280FC294CB97A1ADA4A75A
+C82758A5F184141CD0A3EE405D76382DA3C7EB25DD34B0A16026844928D541CF
 ```
 
 </details>
 
-| Android ARM64 APK | v9.0.0.39 |
+| Android ARM64 APK | v9.0.0.40 |
 | --- | --- |
-| File | `Cosmox-9.0.0.39-arm64.apk` |
-| Size | 42.64 MiB · 44,708,340 bytes (`versionCode 9000044`) |
-| SHA-256 | `8FA71C904F9C34FE7F57C9B6F1963E122358212217831E65F129E513B5E110EB` |
+| File | `Cosmox-9.0.0.40-arm64.apk` |
+| Size | 42.78 MiB · 44,855,796 bytes (`versionCode 9000045`) |
+| SHA-256 | `8D1AE6E3DCEA19E95D4B4B9D4F787464D6AD4B263DF36F8CCCAAC3595C8CA9C6` |
 | Signature | APK Signature Scheme v2 verified |
 
 ## Trial & Full Version
@@ -431,7 +444,7 @@ Yes. Each profile runs in its own isolated WebView2 partition with optional per-
 Only explicit **Full Social Access** profiles approve supported organic social publishing cards (`facebook_cli`, `threads`, `instagram`, `pinterest`). Paid ads/spend, billing, credentials, auth, emails/DMs, comments, and page/account deletion remain blocked.
 
 **How do I verify the Windows installer?**
-Run `Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.39-x64-Setup.exe'` in PowerShell and confirm it matches `B38BB858D0A8ECE693A6479572741BFBC0EA5E73ED280FC294CB97A1ADA4A75A`.
+Run `Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.40-x64-Setup.exe'` in PowerShell and confirm it matches `C82758A5F184141CD0A3EE405D76382DA3C7EB25DD34B0A16026844928D541CF`.
 
 **Keywords:** multi account AI manager Windows, multiple ChatGPT accounts app, multiple Muse accounts Windows, isolated WebView2 browser profiles, AI quota tracker Windows, multi-agent group chat desktop app, per-account proxy manager, encrypted AI account backup.
 
