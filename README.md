@@ -360,7 +360,7 @@ Open **Check for updates** and turn on **Automatic updates**. While the app is r
 | Windows x64 installer | v9.0.0.37 |
 | --- | --- |
 | File | `Cosmox-9.0.0.37-x64-Setup.exe` |
-| Size | 33.62 MiB · 35,251,976 bytes |
+| Size | 33.62 MiB · 35,254,897 bytes |
 | Publisher signature | Unsigned |
 | Requirements | Windows 10 or 11 x64, WebView2 runtime (Setup needs internet if the runtime is missing), internet for online providers, sync and updates |
 
@@ -376,7 +376,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.37-x64-Setup.exe'
 Expected SHA-256
 
 ```text
-2763947FAC970EB1AADCFC89574656DD2FFEA6FFD36D49B1DE41A7CB131FC408
+B7ADB665810BC188B27EBB9E485034812E7C20B56A9283136D776306DAE2490E
 ```
 
 </details>
@@ -410,7 +410,7 @@ Yes. Each profile runs in its own isolated WebView2 partition with optional per-
 Only explicit **Full Social Access** profiles approve supported organic social publishing cards (`facebook_cli`, `threads`, `instagram`, `pinterest`). Paid ads/spend, billing, credentials, auth, emails/DMs, comments, and page/account deletion remain blocked.
 
 **How do I verify the Windows installer?**
-Run `Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.37-x64-Setup.exe'` in PowerShell and confirm it matches `2763947FAC970EB1AADCFC89574656DD2FFEA6FFD36D49B1DE41A7CB131FC408`.
+Run `Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.37-x64-Setup.exe'` in PowerShell and confirm it matches `B7ADB665810BC188B27EBB9E485034812E7C20B56A9283136D776306DAE2490E`.
 
 **Keywords:** multi account AI manager Windows, multiple ChatGPT accounts app, multiple Muse accounts Windows, isolated WebView2 browser profiles, AI quota tracker Windows, multi-agent group chat desktop app, per-account proxy manager, encrypted AI account backup.
 
