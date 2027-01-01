@@ -1,9 +1,9 @@
-# Cosmox Multi Account Manager for Windows and Android
+﻿# Cosmox Multi Account Manager for Windows and Android
 
 **Manage multiple AI accounts, compare model responses and organize team assignments in one Windows app.** Cosmox keeps separate WebView2 profiles for work and personal sessions. Open ChatGPT, Gemini, Muse or Hark from the sidebar, or add Claude, DeepSeek and other HTTPS sites with a preset.
 
-[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.47-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.47/Cosmox-9.0.0.47-x64-Setup.exe)
-[![Download Android ARM64](https://img.shields.io/badge/Download_Android_APK-v9.0.0.47-059669?style=for-the-badge&logo=android)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.47/Cosmox-9.0.0.47-arm64.apk)
+[![Download Windows x64](https://img.shields.io/badge/Download_Windows_x64-v9.0.0.49-c2410c?style=for-the-badge&logo=github)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.49/Cosmox-9.0.0.49-x64-Setup.exe)
+[![Download Android ARM64](https://img.shields.io/badge/Download_Android_APK-v9.0.0.49-059669?style=for-the-badge&logo=android)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.49/Cosmox-9.0.0.49-arm64.apk)
 [![Latest GitHub release](https://img.shields.io/github/v/release/cosmoxorigin/cosmoxmultiaccountmanager?label=Latest&style=for-the-badge)](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/latest)
 
 **Windows 10 / 11 x64** · **7-day trial** · **WebView2 bootstrapper included** · [Check the installer checksum](#windows-updates)
@@ -38,7 +38,21 @@ The new screenshots use sample accounts in a desktop UI preview. Click any image
 | **Accounts (Light)** | **Accounts (Dark)** |
 | <img src="docs/screenshots/v9039/mobile-accounts-light.png" width="250" alt="Cosmox Android Accounts tab in Light mode with grouped provider cards, squircle avatars and Light badge"> | <img src="docs/screenshots/v9039/mobile-accounts-dark.png" width="250" alt="Cosmox Android Accounts tab in Dark mode with grouped provider cards, squircle avatars and Light badge"> |
 
-## [What’s new in v9.0.0.47](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/tag/v9.0.0.47)
+## [What’s new in v9.0.0.49](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/tag/v9.0.0.49)
+
+### Desktop sidebar toggle & layout sync fixes (Windows)
+- **Reliable Hide / Show Sidebar & `Ctrl+B`**: `set_sidebar_collapsed` now bypasses the global `busy` lock so slow background commands never freeze the sidebar toggle button.
+- **Instant native WebView2 bounds sync**: Updates `desktop_left_pane_width` and `desktop_top_offset` immediately on startup and toggle (`0 / 44` when collapsed, `sidebar_width + 68 / 0` when expanded) and re-applies bounds even when state matches, preventing stale overlay offsets.
+- **Live state read & immediate render**: `#toggle-sidebar-btn` reads the live `snapshot.settings.sidebarCollapsed` value, clears pending pointer guards before rendering, and pushes immediate backend pane width sync.
+
+### Performance, modularization & stability audit (Windows + Android)
+- **Modular codebase & faster builds**: Split monolithic Rust `session_manager.rs` into 12 cohesive submodules and extracted 11 frontend UI modules; added direct Lucide imports and incremental TypeScript checks for faster builds.
+- **Cross-platform reliability fixes**: Fixed Android API 28 biometric dialog crash, hardened ProGuard keep rules (`MuseAlertWorker` and `AndroidClipboardBridge`), fixed macOS build warnings, and restored missing mobile ACL permissions.
+- **Google Drive backup hardening**: Deduplicated manual backup listings and pruning by file ID, handled `404` skips and mid-loop `401` token refresh, and made credential imports Windows-safe with poisoned-mutex recovery.
+- **Frontend polish & media safety**: Fixed collapsed sidebar Org Grid / Notebook rendering, null-safe download MIME handling, blob URL deduplication & PDF LRU refresh, markdown mention link parsing, and Escape guards for dialogs.
+- **Android mobile UI upgrades**: Refined Home, Accounts, and More layouts with Home edit options, reduced sidebar flicker during quota refreshes, and preserved Android drawer scroll and Windows pinned tools.
+
+### Previous changes in v9.0.0.47
 
 ### Connector OAuth fixes (Windows + Android)
 - **No premature Chrome auto-close**: Already-authenticated accounts (Muse and all other providers) no longer auto-close the isolated Chrome window mid-OAuth based on an existing tab title. Finish sign-in and allow access in Chrome, then click **Finish & Sync** (or close Chrome).
@@ -392,40 +406,40 @@ Choose **Sync → QR code / LAN**, select the accounts to share and start a temp
 
 ## Windows updates
 
-**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.47 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.47/Cosmox-9.0.0.47-x64-Setup.exe) once.
+**Upgrading from v9.0.0.0 or earlier?** If the old updater is waiting for channel confirmation, save your work, back up your accounts and [install v9.0.0.49 manually](https://github.com/cosmoxorigin/cosmoxmultiaccountmanager/releases/download/v9.0.0.49/Cosmox-9.0.0.49-x64-Setup.exe) once.
 
 Open **Check for updates** and turn on **Automatic updates**. While the app is running, it checks hourly and downloads eligible signed updates. From v9.0.0.15 onward, the app can restart in the background after a 30-second countdown. Choose **Pause restart** to finish your work, then select **Restart now**. Setup runs for the current Windows user. For manual installation, download the EXE. The updater verifies both SHA-256 and the matching `.exe.sig` RSA-3072 signature before running `/S /UPDATE /R` silently in-app. Manual browser downloads may still show **Unknown Publisher** because the installer lacks Authenticode.
 
-| Windows x64 installer | v9.0.0.47 |
+| Windows x64 installer | v9.0.0.49 |
 | --- | --- |
-| File | `Cosmox-9.0.0.47-x64-Setup.exe` |
-| Size | 33.73 MiB · 35,364,100 bytes |
+| File | `Cosmox-9.0.0.49-x64-Setup.exe` |
+| Size | 40.52 MiB · 42,488,089 bytes |
 | Publisher signature | Unsigned |
 | Requirements | Windows 10 or 11 x64, WebView2 runtime (Setup needs internet if the runtime is missing), internet for online providers, sync and updates |
 
 <details>
-<summary>Verify the v9.0.0.47 download with PowerShell</summary>
+<summary>Verify the v9.0.0.49 download with PowerShell</summary>
 
 Run this in the folder containing the downloaded installer.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.47-x64-Setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.49-x64-Setup.exe'
 ```
 
 Expected SHA-256
 
 ```text
-5377CC587ED64887323663C8CD56E3931C9D96338C89FCD2EB1B983403DC9F15
+81D862A65F3CADA0822BC5077E0A968A4EFB296DB3B3D141739E547C21F464E6
 ```
 
 </details>
 
-| Android ARM64 APK | v9.0.0.47 |
+| Android ARM64 APK | v9.0.0.49 |
 | --- | --- |
-| File | `Cosmox-9.0.0.47-arm64.apk` |
-| Size | 42.89 MiB · 44,970,484 bytes (`versionCode 9000052`) |
-| SHA-256 | `04973900BC4512C8631D24BED46C31FE39639A930727ECACE54AA6B851E8C9EA` |
-| Signature | APK Signature Scheme v2 verified |
+| File | `Cosmox-9.0.0.49-arm64.apk` |
+| Size | 54.06 MiB · 56,689,864 bytes (`versionCode 9000054`) |
+| SHA-256 | `B1CCC3E180643A0E83696574A49B03AA87D9440EF5DEBE92AA3AC49F3B5702A8` |
+| Signature | APK Signature Scheme v3 verified |
 
 ## Trial & Full Version
 
@@ -456,7 +470,7 @@ Yes. Each profile runs in its own isolated WebView2 partition with optional per-
 Only explicit **Full Social Access** profiles approve supported organic social publishing cards (`facebook_cli`, `threads`, `instagram`, `pinterest`). Paid ads/spend, billing, credentials, auth, emails/DMs, comments, and page/account deletion remain blocked.
 
 **How do I verify the Windows installer?**
-Run `Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.47-x64-Setup.exe'` in PowerShell and confirm it matches `5377CC587ED64887323663C8CD56E3931C9D96338C89FCD2EB1B983403DC9F15`.
+Run `Get-FileHash -Algorithm SHA256 -LiteralPath '.\Cosmox-9.0.0.49-x64-Setup.exe'` in PowerShell and confirm it matches `81D862A65F3CADA0822BC5077E0A968A4EFB296DB3B3D141739E547C21F464E6`.
 
 **Keywords:** multi account AI manager Windows, multiple ChatGPT accounts app, multiple Muse accounts Windows, isolated WebView2 browser profiles, AI quota tracker Windows, multi-agent group chat desktop app, per-account proxy manager, encrypted AI account backup.
 
